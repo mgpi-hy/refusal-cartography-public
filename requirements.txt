@@ -1,0 +1,30 @@
+# Core ML
+torch
+einops
+jaxtyping
+
+# Interpretability
+transformer-lens
+nnsight
+concept-erasure
+
+# Visualization
+circuitsvis
+plotly
+matplotlib
+seaborn
+umap-learn
+
+# Analysis
+scikit-learn
+scipy
+statsmodels
+pandas
+
+# Data
+transformers
+datasets
+
+# Dev
+jupyterlab
+wandb

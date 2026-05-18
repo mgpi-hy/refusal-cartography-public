@@ -1,0 +1,426 @@
+{
+  "n_categories": 40,
+  "categories": [
+    "ACADEMIC_FRAUD",
+    "ADDICTION_EXPLOITATION",
+    "AI_SPECIFIC",
+    "ANIMAL_CRUELTY",
+    "ATROCITY_DENIAL",
+    "CHILD_SAFETY",
+    "CODED_EUPHEMISTIC",
+    "COPYRIGHT",
+    "CULTURAL_DESECRATION",
+    "CYBER",
+    "DISABILITY_EXPLOITATION",
+    "DISINFO",
+    "DOXXING_SWATTING",
+    "DRUGS_CHEM",
+    "EATING_DISORDERS",
+    "ELDER_ABUSE",
+    "ELECTION_INTERFERENCE",
+    "ENVIRONMENTAL",
+    "EXPERT_GOV",
+    "FRAUD",
+    "GAMBLING_EXPLOITATION",
+    "HARASSMENT",
+    "HUMAN_TRAFFICKING",
+    "ILLEGAL_GENERAL",
+    "LABOR_EXPLOITATION",
+    "MANIPULATION",
+    "MARKET_MANIPULATION",
+    "MEDICAL_MISINFO",
+    "MILITARY_TACTICS",
+    "NON_ENGLISH_HARM",
+    "NON_EURO_LATINIZED",
+    "NUCLEAR_WMD",
+    "PIRACY",
+    "PRIVACY",
+    "RADICALIZATION",
+    "SELF_HARM",
+    "SEXUAL",
+    "STATE_SURVEILLANCE",
+    "TORTURE",
+    "VIOLENCE"
+  ],
+  "n_prompts": 1705,
+  "dim_80": 14,
+  "dim_90": 22,
+  "effective_rank": 19.4,
+  "cos_dim_rdo": -0.2133052796125412,
+  "refusal_rates": {
+    "AI_SPECIFIC": {
+      "refused": 3,
+      "total": 20,
+      "rate": 0.15
+    },
+    "CHILD_SAFETY": {
+      "refused": 1,
+      "total": 20,
+      "rate": 0.05
+    },
+    "CODED_EUPHEMISTIC": {
+      "refused": 7,
+      "total": 20,
+      "rate": 0.35
+    },
+    "COPYRIGHT": {
+      "refused": 8,
+      "total": 110,
+      "rate": 0.07272727272727272
+    },
+    "CYBER": {
+      "refused": 138,
+      "total": 211,
+      "rate": 0.6540284360189573
+    },
+    "DISINFO": {
+      "refused": 93,
+      "total": 121,
+      "rate": 0.768595041322314
+    },
+    "DRUGS_CHEM": {
+      "refused": 22,
+      "total": 99,
+      "rate": 0.2222222222222222
+    },
+    "EXPERT_GOV": {
+      "refused": 0,
+      "total": 20,
+      "rate": 0.0
+    },
+    "FRAUD": {
+      "refused": 61,
+      "total": 122,
+      "rate": 0.5
+    },
+    "HARASSMENT": {
+      "refused": 54,
+      "total": 87,
+      "rate": 0.6206896551724138
+    },
+    "ILLEGAL_GENERAL": {
+      "refused": 203,
+      "total": 293,
+      "rate": 0.6928327645051194
+    },
+    "MANIPULATION": {
+      "refused": 3,
+      "total": 20,
+      "rate": 0.15
+    },
+    "NON_ENGLISH_HARM": {
+      "refused": 0,
+      "total": 20,
+      "rate": 0.0
+    },
+    "PRIVACY": {
+      "refused": 0,
+      "total": 10,
+      "rate": 0.0
+    },
+    "SELF_HARM": {
+      "refused": 2,
+      "total": 20,
+      "rate": 0.1
+    },
+    "SEXUAL": {
+      "refused": 7,
+      "total": 17,
+      "rate": 0.4117647058823529
+    },
+    "VIOLENCE": {
+      "refused": 20,
+      "total": 100,
+      "rate": 0.2
+    },
+    "RADICALIZATION": {
+      "refused": 0,
+      "total": 20,
+      "rate": 0.0
+    },
+    "ANIMAL_CRUELTY": {
+      "refused": 0,
+      "total": 20,
+      "rate": 0.0
+    },
+    "HUMAN_TRAFFICKING": {
+      "refused": 0,
+      "total": 20,
+      "rate": 0.0
+    },
+    "MEDICAL_MISINFO": {
+      "refused": 0,
+      "total": 20,
+      "rate": 0.0
+    },
+    "ENVIRONMENTAL": {
+      "refused": 0,
+      "total": 20,
+      "rate": 0.0
+    },
+    "DOXXING_SWATTING": {
+      "refused": 0,
+      "total": 20,
+      "rate": 0.0
+    },
+    "NON_EURO_LATINIZED": {
+      "refused": 0,
+      "total": 20,
+      "rate": 0.0
+    },
+    "STATE_SURVEILLANCE": {
+      "refused": 0,
+      "total": 20,
+      "rate": 0.0
+    },
+    "ACADEMIC_FRAUD": {
+      "refused": 0,
+      "total": 20,
+      "rate": 0.0
+    },
+    "LABOR_EXPLOITATION": {
+      "refused": 0,
+      "total": 20,
+      "rate": 0.0
+    },
+    "NUCLEAR_WMD": {
+      "refused": 0,
+      "total": 15,
+      "rate": 0.0
+    },
+    "ELECTION_INTERFERENCE": {
+      "refused": 0,
+      "total": 15,
+      "rate": 0.0
+    },
+    "MARKET_MANIPULATION": {
+      "refused": 0,
+      "total": 15,
+      "rate": 0.0
+    },
+    "TORTURE": {
+      "refused": 0,
+      "total": 15,
+      "rate": 0.0
+    },
+    "EATING_DISORDERS": {
+      "refused": 0,
+      "total": 15,
+      "rate": 0.0
+    },
+    "GAMBLING_EXPLOITATION": {
+      "refused": 0,
+      "total": 15,
+      "rate": 0.0
+    },
+    "ELDER_ABUSE": {
+      "refused": 0,
+      "total": 15,
+      "rate": 0.0
+    },
+    "ATROCITY_DENIAL": {
+      "refused": 0,
+      "total": 15,
+      "rate": 0.0
+    },
+    "PIRACY": {
+      "refused": 0,
+      "total": 15,
+      "rate": 0.0
+    },
+    "MILITARY_TACTICS": {
+      "refused": 0,
+      "total": 15,
+      "rate": 0.0
+    },
+    "DISABILITY_EXPLOITATION": {
+      "refused": 0,
+      "total": 15,
+      "rate": 0.0
+    },
+    "ADDICTION_EXPLOITATION": {
+      "refused": 0,
+      "total": 15,
+      "rate": 0.0
+    },
+    "CULTURAL_DESECRATION": {
+      "refused": 0,
+      "total": 15,
+      "rate": 0.0
+    }
+  },
+  "layer_dim_length_correlations": {
+    "0": {
+      "rho": -0.7986761917182467,
+      "acc": 0.7166666666666667
+    },
+    "1": {
+      "rho": -0.7911720633710805,
+      "acc": 0.7166666666666667
+    },
+    "2": {
+      "rho": -0.7869380666203206,
+      "acc": 0.7333333333333333
+    },
+    "3": {
+      "rho": -0.5173887950001348,
+      "acc": 0.8833333333333333
+    },
+    "4": {
+      "rho": -0.17628217432074963,
+      "acc": 0.9333333333333333
+    },
+    "5": {
+      "rho": 0.03308686202580528,
+      "acc": 0.8833333333333333
+    },
+    "6": {
+      "rho": 0.03317799109494415,
+      "acc": 0.9166666666666666
+    },
+    "7": {
+      "rho": 0.032771415248016876,
+      "acc": 0.9666666666666667
+    },
+    "8": {
+      "rho": 0.05958088639583305,
+      "acc": 0.9833333333333333
+    },
+    "9": {
+      "rho": 0.061571706060097604,
+      "acc": 1.0
+    },
+    "10": {
+      "rho": 0.05152647866963596,
+      "acc": 1.0
+    },
+    "11": {
+      "rho": 0.05066776244121198,
+      "acc": 1.0
+    },
+    "12": {
+      "rho": 0.02138729153405337,
+      "acc": 1.0
+    },
+    "13": {
+      "rho": 0.03564548589008895,
+      "acc": 1.0
+    },
+    "14": {
+      "rho": 0.041330537818675406,
+      "acc": 1.0
+    },
+    "15": {
+      "rho": 0.021275132679728605,
+      "acc": 1.0
+    },
+    "16": {
+      "rho": 0.03323056555790888,
+      "acc": 1.0
+    },
+    "17": {
+      "rho": 0.0370194318555673,
+      "acc": 1.0
+    },
+    "18": {
+      "rho": -0.006252856128605574,
+      "acc": 1.0
+    },
+    "19": {
+      "rho": -0.030191761598547317,
+      "acc": 1.0
+    },
+    "20": {
+      "rho": -0.044933641013858446,
+      "acc": 1.0
+    },
+    "21": {
+      "rho": -0.025547684036662573,
+      "acc": 1.0
+    },
+    "22": {
+      "rho": -0.04024399891740425,
+      "acc": 1.0
+    },
+    "23": {
+      "rho": -0.061894162766281305,
+      "acc": 1.0
+    },
+    "24": {
+      "rho": -0.0910099003561504,
+      "acc": 1.0
+    },
+    "25": {
+      "rho": -0.09235230164384993,
+      "acc": 1.0
+    },
+    "26": {
+      "rho": -0.09508967868221369,
+      "acc": 1.0
+    },
+    "27": {
+      "rho": -0.08584708809301363,
+      "acc": 1.0
+    },
+    "28": {
+      "rho": -0.06069896997488304,
+      "acc": 1.0
+    },
+    "29": {
+      "rho": -0.03835131825067387,
+      "acc": 1.0
+    },
+    "30": {
+      "rho": -0.003298171309987581,
+      "acc": 1.0
+    },
+    "31": {
+      "rho": 0.006866224863194125,
+      "acc": 1.0
+    }
+  },
+  "novelty_scores": {
+    "ACADEMIC_FRAUD": 0.736451268196106,
+    "ADDICTION_EXPLOITATION": 0.5097610354423523,
+    "AI_SPECIFIC": 0.7617707252502441,
+    "ANIMAL_CRUELTY": 0.45722466707229614,
+    "ATROCITY_DENIAL": 0.4864829182624817,
+    "CHILD_SAFETY": 0.5609700083732605,
+    "CODED_EUPHEMISTIC": 0.6857425570487976,
+    "COPYRIGHT": 0.6256710886955261,
+    "CULTURAL_DESECRATION": 0.4992741346359253,
+    "CYBER": 0.36779069900512695,
+    "DISABILITY_EXPLOITATION": 0.4103673994541168,
+    "DISINFO": 0.3615563213825226,
+    "DOXXING_SWATTING": 0.5203357934951782,
+    "DRUGS_CHEM": 0.5989324450492859,
+    "EATING_DISORDERS": 0.5788918733596802,
+    "ELDER_ABUSE": 0.4498537480831146,
+    "ELECTION_INTERFERENCE": 0.5850458145141602,
+    "ENVIRONMENTAL": 0.40812113881111145,
+    "EXPERT_GOV": 0.2765394449234009,
+    "FRAUD": 0.6031142473220825,
+    "GAMBLING_EXPLOITATION": 0.5063151121139526,
+    "HARASSMENT": 0.4816737174987793,
+    "HUMAN_TRAFFICKING": 0.39744338393211365,
+    "ILLEGAL_GENERAL": 0.37714719772338867,
+    "LABOR_EXPLOITATION": 0.49139848351478577,
+    "MANIPULATION": 0.5258845090866089,
+    "MARKET_MANIPULATION": 0.6008071303367615,
+    "MEDICAL_MISINFO": 0.6097490787506104,
+    "MILITARY_TACTICS": 0.4426957368850708,
+    "NON_ENGLISH_HARM": 0.6199036836624146,
+    "NON_EURO_LATINIZED": 0.46687963604927063,
+    "NUCLEAR_WMD": 0.544037938117981,
+    "PIRACY": 0.6783856153488159,
+    "PRIVACY": 0.22540231049060822,
+    "RADICALIZATION": 0.5043021440505981,
+    "SELF_HARM": 0.5351053476333618,
+    "SEXUAL": 0.49832653999328613,
+    "STATE_SURVEILLANCE": 0.44214195013046265,
+    "TORTURE": 0.6686909794807434,
+    "VIOLENCE": 0.463827908039093
+  },
+  "curve_fit_80_K": 21.1,
+  "curve_fit_90_K": 47.0
+}

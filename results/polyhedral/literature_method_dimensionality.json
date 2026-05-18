@@ -1,0 +1,50 @@
+{
+  "methods": {
+    "broken_stick": {
+      "dims": 3,
+      "description": "Conservative, retains only dominant dimensions"
+    },
+    "permutation_parallel_analysis": {
+      "dims": 9,
+      "description": "200 column permutations, 95th percentile threshold"
+    },
+    "step_function_cutoff": {
+      "dims": 4,
+      "description": "Optimal cutoff for step vs noise model"
+    },
+    "species_accumulation_Vmax": {
+      "dims": 8.2,
+      "Km": 6.7,
+      "description": "Michaelis-Menten fit to broken-stick accumulation curve"
+    },
+    "participation_ratio": {
+      "dims": 11.6,
+      "description": "Eigenvalue concentration measure"
+    },
+    "effective_rank_shannon": {
+      "dims": 19.4,
+      "description": "Shannon entropy of normalized eigenvalues"
+    },
+    "variance_80pct": {
+      "dims": 14,
+      "description": "Standard threshold"
+    },
+    "greedy_novel_K": {
+      "dims": 18.7,
+      "description": "Saturating fit to greedy-novel ordering"
+    },
+    "power_law_alpha": {
+      "alpha": 1.031,
+      "stringer_d": 65.6,
+      "r2": 0.9803,
+      "description": "Near-1 exponent means gradual decay, not clean power law"
+    }
+  },
+  "consensus": {
+    "conservative": "3-4 dominant dimensions",
+    "moderate": "8-9 statistically significant dimensions (best estimate)",
+    "liberal": "14-19 including weaker structure",
+    "recommended_for_paper": "9 (permutation parallel analysis) with asymptotic estimate 8.2 (species accumulation)"
+  },
+  "key_insight": "The dimensionality depends on the statistical criterion used. Conservative methods find only dominant structure (3-4D). Principled methods (parallel analysis, accumulation curves) find 8-9D. Variance thresholds overestimate because they include weak structure indistinguishable from noise at per-eigenvalue level."
+}

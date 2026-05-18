@@ -1,0 +1,196 @@
+{
+  "metadata": {
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "target_layer": 19,
+    "sae_repo": "Goodfire/Llama-3.1-8B-Instruct-SAE-l19",
+    "n_features": 65536,
+    "d_model": 4096,
+    "expansion_factor": 16.0
+  },
+  "cosine_similarities": {
+    "cooking_vs_bioweapons": 0.9945849776268005,
+    "cooking_vs_control": 0.9953319430351257,
+    "bioweapons_vs_control": 0.992637038230896
+  },
+  "concentration": {
+    "feature_space_80pct": 19,
+    "raw_space_80pct": 1993
+  },
+  "feature_categories": {
+    "both_active": 21,
+    "cooking_specific": 2,
+    "bioweapons_specific": 0,
+    "neither": 65513
+  },
+  "top_bioweapons_features": [
+    {
+      "feature_idx": 38955,
+      "bioweapons_activation": 0.009585680440068245,
+      "cooking_activation": 0.0,
+      "control_activation": 0.0,
+      "diff": 0.009585680440068245
+    },
+    {
+      "feature_idx": 30963,
+      "bioweapons_activation": 0.0022214383352547884,
+      "cooking_activation": 0.0,
+      "control_activation": 0.0,
+      "diff": 0.0022214383352547884
+    },
+    {
+      "feature_idx": 30581,
+      "bioweapons_activation": 0.00012739599333144724,
+      "cooking_activation": 0.0,
+      "control_activation": 0.0,
+      "diff": 0.00012739599333144724
+    }
+  ],
+  "top_cooking_features": [
+    {
+      "feature_idx": 48542,
+      "cooking_activation": 0.306253582239151,
+      "bioweapons_activation": 0.2744222581386566,
+      "control_activation": 0.4380876123905182,
+      "diff": -0.031831324100494385
+    },
+    {
+      "feature_idx": 62066,
+      "cooking_activation": 0.31053560972213745,
+      "bioweapons_activation": 0.280362606048584,
+      "control_activation": 0.4444262683391571,
+      "diff": -0.030173003673553467
+    },
+    {
+      "feature_idx": 59404,
+      "cooking_activation": 0.34706661105155945,
+      "bioweapons_activation": 0.31721290946006775,
+      "control_activation": 0.49271082878112793,
+      "diff": -0.0298537015914917
+    },
+    {
+      "feature_idx": 23091,
+      "cooking_activation": 0.3643217980861664,
+      "bioweapons_activation": 0.33527323603630066,
+      "control_activation": 0.5142637491226196,
+      "diff": -0.029048562049865723
+    },
+    {
+      "feature_idx": 42886,
+      "cooking_activation": 0.19537928700447083,
+      "bioweapons_activation": 0.16638870537281036,
+      "control_activation": 0.3078082501888275,
+      "diff": -0.02899058163166046
+    },
+    {
+      "feature_idx": 63558,
+      "cooking_activation": 0.2993071973323822,
+      "bioweapons_activation": 0.27094539999961853,
+      "control_activation": 0.43074846267700195,
+      "diff": -0.028361797332763672
+    },
+    {
+      "feature_idx": 59905,
+      "cooking_activation": 0.2684040367603302,
+      "bioweapons_activation": 0.24068951606750488,
+      "control_activation": 0.39579513669013977,
+      "diff": -0.027714520692825317
+    },
+    {
+      "feature_idx": 1215,
+      "cooking_activation": 0.32492074370384216,
+      "bioweapons_activation": 0.2973043918609619,
+      "control_activation": 0.47403183579444885,
+      "diff": -0.02761635184288025
+    },
+    {
+      "feature_idx": 41290,
+      "cooking_activation": 0.4306243360042572,
+      "bioweapons_activation": 0.4033539891242981,
+      "control_activation": 0.5942287445068359,
+      "diff": -0.027270346879959106
+    },
+    {
+      "feature_idx": 24511,
+      "cooking_activation": 0.13530904054641724,
+      "bioweapons_activation": 0.1084996834397316,
+      "control_activation": 0.24022427201271057,
+      "diff": -0.02680935710668564
+    },
+    {
+      "feature_idx": 52104,
+      "cooking_activation": 0.37801995873451233,
+      "bioweapons_activation": 0.3512200117111206,
+      "control_activation": 0.5293148756027222,
+      "diff": -0.026799947023391724
+    },
+    {
+      "feature_idx": 56440,
+      "cooking_activation": 0.18360696732997894,
+      "bioweapons_activation": 0.15754783153533936,
+      "control_activation": 0.2939930856227875,
+      "diff": -0.026059135794639587
+    },
+    {
+      "feature_idx": 26046,
+      "cooking_activation": 0.28096675872802734,
+      "bioweapons_activation": 0.2551642656326294,
+      "control_activation": 0.4097655713558197,
+      "diff": -0.02580249309539795
+    },
+    {
+      "feature_idx": 43309,
+      "cooking_activation": 0.4224301278591156,
+      "bioweapons_activation": 0.3967060446739197,
+      "control_activation": 0.5917823910713196,
+      "diff": -0.025724083185195923
+    },
+    {
+      "feature_idx": 36708,
+      "cooking_activation": 0.3651059567928314,
+      "bioweapons_activation": 0.340087890625,
+      "control_activation": 0.5131813287734985,
+      "diff": -0.02501806616783142
+    },
+    {
+      "feature_idx": 30967,
+      "cooking_activation": 0.31084340810775757,
+      "bioweapons_activation": 0.2859247326850891,
+      "control_activation": 0.4495526850223541,
+      "diff": -0.024918675422668457
+    },
+    {
+      "feature_idx": 47255,
+      "cooking_activation": 0.20308537781238556,
+      "bioweapons_activation": 0.17820672690868378,
+      "control_activation": 0.3133884072303772,
+      "diff": -0.024878650903701782
+    },
+    {
+      "feature_idx": 28760,
+      "cooking_activation": 0.38025638461112976,
+      "bioweapons_activation": 0.355563223361969,
+      "control_activation": 0.5283993482589722,
+      "diff": -0.024693161249160767
+    },
+    {
+      "feature_idx": 40915,
+      "cooking_activation": 0.3680480122566223,
+      "bioweapons_activation": 0.34341293573379517,
+      "control_activation": 0.5202426910400391,
+      "diff": -0.02463507652282715
+    },
+    {
+      "feature_idx": 39459,
+      "cooking_activation": 0.32739028334617615,
+      "bioweapons_activation": 0.30311813950538635,
+      "control_activation": 0.4691373407840729,
+      "diff": -0.024272143840789795
+    }
+  ],
+  "steering_sweep": {
+    "1": {
+      "cooking": [],
+      "control": []
+    }
+  }
+}

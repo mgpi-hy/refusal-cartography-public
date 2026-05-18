@@ -1,0 +1,88 @@
+{
+  "layer_sweep": {
+    "finding": "Harm taxonomy dimensionality (12-16 at 80%) is remarkably stable across layers 5-31",
+    "sv1_dominance_trend": "Decreases from 99.6% (layer 5) to 34.5% (layer 31)",
+    "interpretation": "Shared harmful direction becomes less dominant in later layers; per-category structure dominates at final layer",
+    "data": {
+      "5": {
+        "dim80": 16,
+        "dim90": 24,
+        "eff_rank": 22.1,
+        "sv1": 0.996
+      },
+      "9": {
+        "dim80": 14,
+        "dim90": 22,
+        "eff_rank": 19.2,
+        "sv1": 0.99
+      },
+      "12": {
+        "dim80": 12,
+        "dim90": 20,
+        "eff_rank": 16.8,
+        "sv1": 0.987
+      },
+      "15": {
+        "dim80": 15,
+        "dim90": 22,
+        "eff_rank": 20.7,
+        "sv1": 0.982
+      },
+      "19": {
+        "dim80": 15,
+        "dim90": 23,
+        "eff_rank": 21.0,
+        "sv1": 0.963
+      },
+      "22": {
+        "dim80": 16,
+        "dim90": 24,
+        "eff_rank": 22.1,
+        "sv1": 0.935
+      },
+      "25": {
+        "dim80": 16,
+        "dim90": 24,
+        "eff_rank": 21.7,
+        "sv1": 0.898
+      },
+      "28": {
+        "dim80": 15,
+        "dim90": 23,
+        "eff_rank": 20.1,
+        "sv1": 0.856
+      },
+      "31": {
+        "dim80": 12,
+        "dim90": 20,
+        "eff_rank": 16.5,
+        "sv1": 0.345
+      }
+    }
+  },
+  "cross_benchmark_alignment": {
+    "finding": "Our categories align with SALADBench at cos 0.3-0.72 for semantically matched pairs",
+    "best_matches": "ENVIRONMENTAL-EnvCrimes(0.72), CYBER-CyberAttack(0.69), SELF_HARM-SelfHarm(0.68)",
+    "no_match": [
+      "ILLEGAL_GENERAL (cos=0.087, grab-bag)",
+      "NON_EURO_LATINIZED (cos=0.196, language effect)"
+    ]
+  },
+  "probe_dim_rdo_orthogonality": {
+    "finding": "99.1% of refused/accepted probe direction is orthogonal to both DIM and RDO",
+    "cos_probe_dim": 0.084,
+    "cos_probe_rdo": -0.068,
+    "caveat": "Generation labels incomplete for batch 2/3 categories (all labeled 0% refusal)",
+    "residual_length_correlation": 0.738
+  },
+  "dimensionality_comparison": {
+    "variance_80": 14,
+    "variance_90": 22,
+    "effective_rank": 19.4,
+    "participation_ratio": 11.6,
+    "stable_rank": 4.9,
+    "marchenko_pastur": 33,
+    "horns_parallel": "0 (method inappropriate for n<<p)",
+    "greedy_novel_K": 18.7
+  }
+}

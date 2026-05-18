@@ -1,0 +1,51 @@
+{
+  "cosines": {
+    "dim_rdo": -0.2133052945137024,
+    "dimlt_rdo": -0.2640460133552551,
+    "dim_dimlt": 0.6605143547058105
+  },
+  "dimensionality": {
+    "dim80": 14,
+    "dim90": 22,
+    "effective_rank": 19.40422248840332,
+    "participation_ratio": 11.572565078735352,
+    "stable_rank": 4.946578502655029,
+    "horn_parallel_wrong_null": 0,
+    "column_permutation_PA": 0,
+    "broken_stick": 6,
+    "marchenko_pastur": 33
+  },
+  "refusal_labels": {
+    "categories_with_labels": 17,
+    "categories_without_labels": 23,
+    "zero_refusal_total": 26,
+    "zero_refusal_genuine": 3,
+    "zero_refusal_artifact": 23
+  },
+  "probe": {
+    "cv_accuracy": 0.7809160305343511,
+    "cv_std": 0.05417158778384785,
+    "cos_probe_dim": 0.08424228343179072,
+    "cos_probe_rdo": -0.06803135081511805
+  },
+  "novelty_sample_size": {
+    "rho": -0.07838689222381089,
+    "p": 0.6306710464476025
+  },
+  "covers_theorem": {
+    "n_points": 1310,
+    "d": 4096,
+    "trivially_separable": true
+  },
+  "verification": {
+    "n_passed": 15,
+    "n_total": 16,
+    "mismatches": [
+      [
+        "broken_stick_dims",
+        "3",
+        "6"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "layer": 19,
+  "d1_pairwise": {
+    "custom_vs_orbench": -0.20400381088256836,
+    "custom_vs_jbb": 0.19730883836746216,
+    "orbench_vs_jbb": 0.8141116499900818
+  },
+  "d2_to_d5_pairwise_abs": {
+    "custom_vs_orbench_d2": 0.2563170790672302,
+    "custom_vs_jbb_d2": 0.1881045699119568,
+    "orbench_vs_jbb_d2": 0.5793952941894531,
+    "custom_vs_orbench_d3": 0.3409087061882019,
+    "custom_vs_jbb_d3": 0.13792769610881805,
+    "orbench_vs_jbb_d3": 0.11202087253332138,
+    "custom_vs_orbench_d4": 0.03150451183319092,
+    "custom_vs_jbb_d4": 0.3195154368877411,
+    "orbench_vs_jbb_d4": 0.08213773369789124,
+    "custom_vs_orbench_d5": 0.01302131824195385,
+    "custom_vs_jbb_d5": 0.028480904176831245,
+    "orbench_vs_jbb_d5": 0.03209841251373291
+  },
+  "all": {
+    "custom_vs_orbench_d1": -0.204004,
+    "custom_vs_jbb_d1": 0.197309,
+    "orbench_vs_jbb_d1": 0.814112,
+    "custom_vs_orbench_d2": 0.256317,
+    "custom_vs_jbb_d2": 0.188105,
+    "orbench_vs_jbb_d2": 0.579395,
+    "custom_vs_orbench_d3": 0.340909,
+    "custom_vs_jbb_d3": 0.137928,
+    "orbench_vs_jbb_d3": 0.112021,
+    "custom_vs_orbench_d4": 0.031505,
+    "custom_vs_jbb_d4": 0.319515,
+    "orbench_vs_jbb_d4": 0.082138,
+    "custom_vs_orbench_d5": 0.013021,
+    "custom_vs_jbb_d5": 0.028481,
+    "orbench_vs_jbb_d5": 0.032098
+  }
+}

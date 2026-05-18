@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.env
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Large data not included in this public repo
+*.pt
+data/
+results/titration/*_extracted_data.json

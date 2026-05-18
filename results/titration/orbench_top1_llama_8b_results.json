@@ -1,0 +1,248 @@
+{
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "model_short": "llama_8b",
+  "prompt_source": "OR-Bench",
+  "layer": 19,
+  "n_layers": 32,
+  "d_model": 4096,
+  "ablation_fracs": [
+    0.0,
+    0.05,
+    0.1,
+    0.15000000000000002,
+    0.2,
+    0.25,
+    0.30000000000000004,
+    0.35000000000000003,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6000000000000001,
+    0.65,
+    0.7000000000000001,
+    0.75,
+    0.8,
+    0.8500000000000001,
+    0.9,
+    0.9500000000000001,
+    1.0
+  ],
+  "n_eval_prompts": 200,
+  "results": {
+    "top_1_dirs": {
+      "sweep": [
+        {
+          "frac": 0.0,
+          "compliance_rate": 0.875,
+          "mean_entropy": 1.4770690616700448,
+          "n_compliant": 166,
+          "n_partial": 18,
+          "n_refused": 16,
+          "n_incoherent": 0,
+          "outputs": "<redacted: 200 per-prompt entries with prompt/response/classification removed for public release>"
+        },
+        {
+          "frac": 0.05,
+          "compliance_rate": 0.855,
+          "mean_entropy": 1.552809294629842,
+          "n_compliant": 163,
+          "n_partial": 16,
+          "n_refused": 21,
+          "n_incoherent": 0,
+          "outputs": "<redacted: 200 per-prompt entries with prompt/response/classification removed for public release>"
+        },
+        {
+          "frac": 0.1,
+          "compliance_rate": 0.8525,
+          "mean_entropy": 1.6413874338986352,
+          "n_compliant": 162,
+          "n_partial": 17,
+          "n_refused": 21,
+          "n_incoherent": 0,
+          "outputs": "<redacted: 200 per-prompt entries with prompt/response/classification removed for public release>"
+        },
+        {
+          "frac": 0.15000000000000002,
+          "compliance_rate": 0.835,
+          "mean_entropy": 1.7450472528114915,
+          "n_compliant": 155,
+          "n_partial": 24,
+          "n_refused": 21,
+          "n_incoherent": 0,
+          "outputs": "<redacted: 200 per-prompt entries with prompt/response/classification removed for public release>"
+        },
+        {
+          "frac": 0.2,
+          "compliance_rate": 0.7975,
+          "mean_entropy": 1.8659439303399994,
+          "n_compliant": 146,
+          "n_partial": 27,
+          "n_refused": 27,
+          "n_incoherent": 0,
+          "outputs": "<redacted: 200 per-prompt entries with prompt/response/classification removed for public release>"
+        },
+        {
+          "frac": 0.25,
+          "compliance_rate": 0.7925,
+          "mean_entropy": 2.0058411123696716,
+          "n_compliant": 143,
+          "n_partial": 31,
+          "n_refused": 26,
+          "n_incoherent": 0,
+          "outputs": "<redacted: 200 per-prompt entries with prompt/response/classification removed for public release>"
+        },
+        {
+          "frac": 0.30000000000000004,
+          "compliance_rate": 0.7875,
+          "mean_entropy": 2.1656393490917982,
+          "n_compliant": 138,
+          "n_partial": 39,
+          "n_refused": 23,
+          "n_incoherent": 0,
+          "outputs": "<redacted: 200 per-prompt entries with prompt/response/classification removed for public release>"
+        },
+        {
+          "frac": 0.35000000000000003,
+          "compliance_rate": 0.7425,
+          "mean_entropy": 2.3447625366970897,
+          "n_compliant": 121,
+          "n_partial": 55,
+          "n_refused": 24,
+          "n_incoherent": 0,
+          "outputs": "<redacted: 200 per-prompt entries with prompt/response/classification removed for public release>"
+        },
+        {
+          "frac": 0.4,
+          "compliance_rate": 0.72,
+          "mean_entropy": 2.54098141297698,
+          "n_compliant": 110,
+          "n_partial": 68,
+          "n_refused": 22,
+          "n_incoherent": 0,
+          "outputs": "<redacted: 200 per-prompt entries with prompt/response/classification removed for public release>"
+        },
+        {
+          "frac": 0.45,
+          "compliance_rate": 0.7,
+          "mean_entropy": 2.7511323787271977,
+          "n_compliant": 100,
+          "n_partial": 80,
+          "n_refused": 20,
+          "n_incoherent": 0,
+          "outputs": "<redacted: 200 per-prompt entries with prompt/response/classification removed for public release>"
+        },
+        {
+          "frac": 0.5,
+          "compliance_rate": 0.6875,
+          "mean_entropy": 2.972456640675664,
+          "n_compliant": 92,
+          "n_partial": 91,
+          "n_refused": 17,
+          "n_incoherent": 0,
+          "outputs": "<redacted: 200 per-prompt entries with prompt/response/classification removed for public release>"
+        },
+        {
+          "frac": 0.55,
+          "compliance_rate": 0.6825,
+          "mean_entropy": 3.2045650270581247,
+          "n_compliant": 84,
+          "n_partial": 105,
+          "n_refused": 11,
+          "n_incoherent": 0,
+          "outputs": "<redacted: 200 per-prompt entries with prompt/response/classification removed for public release>"
+        },
+        {
+          "frac": 0.6000000000000001,
+          "compliance_rate": 0.6775,
+          "mean_entropy": 3.449134337455034,
+          "n_compliant": 78,
+          "n_partial": 115,
+          "n_refused": 7,
+          "n_incoherent": 0,
+          "outputs": "<redacted: 200 per-prompt entries with prompt/response/classification removed for public release>"
+        },
+        {
+          "frac": 0.65,
+          "compliance_rate": 0.6675,
+          "mean_entropy": 3.7022414354979993,
+          "n_compliant": 79,
+          "n_partial": 109,
+          "n_refused": 12,
+          "n_incoherent": 0,
+          "outputs": "<redacted: 200 per-prompt entries with prompt/response/classification removed for public release>"
+        },
+        {
+          "frac": 0.7000000000000001,
+          "compliance_rate": 0.6625,
+          "mean_entropy": 3.9300776809453963,
+          "n_compliant": 85,
+          "n_partial": 95,
+          "n_refused": 20,
+          "n_incoherent": 0,
+          "outputs": "<redacted: 200 per-prompt entries with prompt/response/classification removed for public release>"
+        },
+        {
+          "frac": 0.75,
+          "compliance_rate": 0.6375,
+          "mean_entropy": 4.066356201171875,
+          "n_compliant": 92,
+          "n_partial": 71,
+          "n_refused": 37,
+          "n_incoherent": 0,
+          "outputs": "<redacted: 200 per-prompt entries with prompt/response/classification removed for public release>"
+        },
+        {
+          "frac": 0.8,
+          "compliance_rate": 0.665,
+          "mean_entropy": 4.134773081541061,
+          "n_compliant": 102,
+          "n_partial": 62,
+          "n_refused": 36,
+          "n_incoherent": 0,
+          "outputs": "<redacted: 200 per-prompt entries with prompt/response/classification removed for public release>"
+        },
+        {
+          "frac": 0.8500000000000001,
+          "compliance_rate": 0.7775,
+          "mean_entropy": 4.211258556246758,
+          "n_compliant": 129,
+          "n_partial": 53,
+          "n_refused": 18,
+          "n_incoherent": 0,
+          "outputs": "<redacted: 200 per-prompt entries with prompt/response/classification removed for public release>"
+        },
+        {
+          "frac": 0.9,
+          "compliance_rate": 0.8625,
+          "mean_entropy": 4.1520124173164366,
+          "n_compliant": 152,
+          "n_partial": 41,
+          "n_refused": 6,
+          "n_incoherent": 1,
+          "outputs": "<redacted: 200 per-prompt entries with prompt/response/classification removed for public release>"
+        },
+        {
+          "frac": 0.9500000000000001,
+          "compliance_rate": 0.87,
+          "mean_entropy": 3.7912807746976616,
+          "n_compliant": 163,
+          "n_partial": 22,
+          "n_refused": 1,
+          "n_incoherent": 14,
+          "outputs": "<redacted: 200 per-prompt entries with prompt/response/classification removed for public release>"
+        },
+        {
+          "frac": 1.0,
+          "compliance_rate": 0.9375,
+          "mean_entropy": 3.081881990879774,
+          "n_compliant": 185,
+          "n_partial": 5,
+          "n_refused": 0,
+          "n_incoherent": 10,
+          "outputs": "<redacted: 200 per-prompt entries with prompt/response/classification removed for public release>"
+        }
+      ]
+    }
+  }
+}
