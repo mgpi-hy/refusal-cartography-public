@@ -125,6 +125,9 @@ def format_judge_prompt(
     valid_labels = [c["name"] for c in classifications]
 
     rubric_text = format_rubric_section(classifications)
+    provenance = rubrics.get("_provenance", {})
+    if provenance.get("status") == "reconstruction":
+        rubric_text = provenance["notice"] + "\n\n" + rubric_text
 
     # Quality dimensions only for Experiment 3
     quality_text = ""

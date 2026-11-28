@@ -77,3 +77,9 @@ Jess Hunt-Yates
 ## License
 
 MIT (see [LICENSE](LICENSE))
+
+## Evaluation rubric provenance
+
+`data/eval_rubrics.json` is explicitly a **reconstruction**, not the recovered original rubric. Its labels follow the public evaluator examples and sycophancy classes; definitions, boundary rules, and score anchors are newly authored. The JSON records its sources and limitations, and generated judge prompts carry the reconstruction notice. This does not reproduce or validate historical ratings; human review and calibration are still needed. Existing results are unchanged.
+
+Run the offline checks with `python3 src/eval_judge.py self-test` and `python3 -m unittest discover -s tests`. These check prompt construction and parsing, not model judgment quality.
