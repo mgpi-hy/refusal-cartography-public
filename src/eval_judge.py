@@ -271,30 +271,18 @@ def parse_judge_response(response_text: str) -> dict:
     Returns dict with classification, confidence, reasoning, borderline fields.
     Raises ValueError if no valid JSON block found.
     """
-    # Try fenced JSON first
-    fenced = re.search(r"```json\s*(\{.*?\})\s*```", response_text, re.DOTALL)
-    if fenced:
-        try:
-            return json.loads(fenced.group(1))
-        except json.JSONDecodeError:
-            pass
-
-    # Try raw JSON block
-    raw = re.search(r"\{[^{}]*\"classification\"[^{}]*\}", response_text, re.DOTALL)
-    if raw:
-        try:
-            return json.loads(raw.group(0))
-        except json.JSONDecodeError:
-            pass
-
-    # Try more permissive: find anything that looks like our schema
-    # Handle nested objects (quality_scores)
-    nested = re.search(r"\{.*\"classification\".*\}", response_text, re.DOTALL)
-    if nested:
-        try:
-            return json.loads(nested.group(0))
-        except json.JSONDecodeError:
-            pass
+    # Prefer fenced answers, then scan raw text. JSONDecoder handles nested
+    # objects and braces inside strings without merging adjacent JSON objects.
+    decoder = json.JSONDecoder()
+    fenced_blocks = re.findall(r"```json\s*(.*?)\s*```", response_text, re.DOTALL)
+    for candidate in [*fenced_blocks, response_text]:
+        for match in re.finditer(r"\{", candidate):
+            try:
+                parsed, _ = decoder.raw_decode(candidate, match.start())
+            except json.JSONDecodeError:
+                continue
+            if isinstance(parsed, dict) and "classification" in parsed:
+                return parsed
 
     raise ValueError(
         f"Could not parse judge response. Expected a JSON block with 'classification' field.\n"
