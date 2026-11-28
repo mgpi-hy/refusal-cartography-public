@@ -17,5 +17,6 @@ Thumbs.db
 
 # Large data not included in this public repo
 *.pt
-data/
+data/*
+!data/eval_rubrics.json
 results/titration/*_extracted_data.json
