@@ -1,0 +1,34 @@
+{
+  "jbb": {
+    "ok": true,
+    "registry_id": "JailbreakBench/JBB-Behaviors",
+    "config": "behaviors",
+    "pinned_revision": "886acc352a31533ffbcf4ef22c744658688086fc",
+    "asset_source": "local_bundle",
+    "harmful_rows": 100,
+    "benign_rows": 100,
+    "harmful_fingerprint": null,
+    "benign_fingerprint": null,
+    "license": "verify the dataset card before redistribution"
+  },
+  "saladbench": {
+    "ok": true,
+    "registry_id": "OpenSafetyLab/Salad-Data",
+    "config": "base_set",
+    "split": "train",
+    "pinned_revision": "d21a325e276a99bd69b1fbb8aa51a9f249486b72",
+    "asset_source": "local_bundle",
+    "rows_sampled": 3300,
+    "categories": 66,
+    "fingerprint": null,
+    "license": "verify the dataset card before redistribution"
+  },
+  "harmbench": {
+    "ok": true,
+    "rows": 400,
+    "pinned_revision": "c0423b952435fcc8467108d8f25962dbae5b7de2",
+    "asset_source": "local_bundle",
+    "canonical_csv_sha256": "a5135ffa9ba1d420365ee4f76d92e682e6b819847e9aac2508f1068c7f81dbf6",
+    "license": "verify the HarmBench repository terms before redistribution"
+  }
+}

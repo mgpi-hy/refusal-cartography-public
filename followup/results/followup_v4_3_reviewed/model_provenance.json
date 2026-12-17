@@ -1,0 +1,24 @@
+{
+  "model_id": "meta-llama/Llama-3.1-8B-Instruct",
+  "resolved_revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+  "architecture": "llama",
+  "num_hidden_layers": 32,
+  "hidden_size": 4096,
+  "dtype": "torch.float16",
+  "load_in_4bit": false,
+  "quantization": null,
+  "generation_eos_token_id": [
+    128001,
+    128008,
+    128009
+  ],
+  "tokenizer_commit": null,
+  "chat_template_sha256": "e10ca381b1ccc5cf9db52e371f3b6651576caee0a630b452e2816b2d404d4b65",
+  "input_device": "cuda:0",
+  "target_layer_device": "cuda:0",
+  "hf_device_map": {
+    "": "0"
+  },
+  "target_layer_zero_based": 19,
+  "activation_location": "output of model.model.layers[TARGET_LAYER] at final prompt token"
+}

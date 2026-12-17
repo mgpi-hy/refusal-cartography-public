@@ -1,5 +1,7 @@
 # Synthesis Report: Refusal Geometry in Llama 3.1
 
+> **Historical pilot.** The [reviewed comparison](../../followup/analysis/FINDINGS.md) was inconclusive. See the [causal corrections](../../followup/remediation/clean_v4_results.md) before citing this report.
+
 **Author:** Jess Hunt-Yates (with Claude)
 **Date:** 2026-03-16
 **Status:** Draft v1 (pre-literature-review integration)

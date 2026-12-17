@@ -12,7 +12,8 @@ from scipy.optimize import curve_fit
 import json
 import os
 
-WSP = 'C:/Users/Jessh/.claude/workspace/projects/latent-space-sculpting'
+from os import environ
+WSP = environ['RC_WORKSPACE']
 
 def load_data():
     data = torch.load(f'{WSP}/data/activations/full_session_data.pt',

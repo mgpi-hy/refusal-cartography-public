@@ -1,5 +1,7 @@
 # The Cone/Funnel Framework: Unifying Refusal Geometry
 
+> **Historical pilot.** The [reviewed comparison](../../followup/analysis/FINDINGS.md) was inconclusive. See the [causal corrections](../../followup/remediation/clean_v4_results.md) before citing this report.
+
 ## Core Insight
 
 The refusal mechanism in safety-trained LLMs is a **polyhedral cone** that funnels multi-dimensional harm detection into one-dimensional refusal. This single geometric structure unifies all prior findings in the field.

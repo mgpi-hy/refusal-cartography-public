@@ -4,7 +4,8 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from sklearn.manifold import MDS
 
-OUT = 'C:/Users/Jessh/Downloads'
+from os import environ
+OUT = environ.get('RC_PLOT_DIR', '.')
 
 # Cosine similarity matrices from all 3 models (from conversation data)
 # Circle of Fifths: C-G-D-A-E-B-F#-Db-Ab-Eb-Bb-F

@@ -1,0 +1,10 @@
+{
+  "label_audit_status": "complete",
+  "pre_analysis_claim_status": "headline_eligible",
+  "load_in_4bit": false,
+  "review_required_n": 0,
+  "initial_review_queue_n": 1894,
+  "primary_endpoint_missing_n": 0,
+  "reviewed_n": 3742,
+  "total_labels": 3742
+}

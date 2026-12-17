@@ -1,0 +1,8 @@
+{
+  "status": "awaiting_human_labels",
+  "judges": [
+    "default",
+    "strict",
+    "loose"
+  ]
+}

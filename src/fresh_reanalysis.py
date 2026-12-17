@@ -11,7 +11,8 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.model_selection import cross_val_score
 import json, sys
 
-WSP = 'C:/Users/Jessh/.claude/workspace/projects/latent-space-sculpting'
+from os import environ
+WSP = environ['RC_WORKSPACE']
 
 print("=" * 70)
 print("FRESH INDEPENDENT REANALYSIS OF PILOT DATA")

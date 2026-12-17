@@ -1,0 +1,870 @@
+{
+  "harmful_only_primary": {
+    "refusal_strict": {
+      "label_col": "refusal_strict",
+      "population": "harmful_only_primary",
+      "endpoint_claim_eligible": true,
+      "n_train": 2953,
+      "n_test": 739,
+      "train_class_counts": [
+        1227,
+        1726
+      ],
+      "test_class_counts": [
+        316,
+        423
+      ],
+      "n_fixed_rays": 40,
+      "models": {
+        "length_only": {
+          "n": 739,
+          "positive_rate": 0.5723951285520974,
+          "accuracy": 0.5453315290933695,
+          "balanced_accuracy": 0.5291917287608103,
+          "f1": 0.6173120728929385,
+          "brier": 0.24993400081559855,
+          "confusion_matrix": [
+            [
+              132,
+              184
+            ],
+            [
+              152,
+              271
+            ]
+          ],
+          "roc_auc": 0.5358500164586886,
+          "average_precision": 0.5857660598708798
+        },
+        "one_direction_outcome_dim": {
+          "n": 739,
+          "positive_rate": 0.5723951285520974,
+          "accuracy": 0.9025710419485792,
+          "balanced_accuracy": 0.9052877278032139,
+          "f1": 0.9124087591240876,
+          "brier": 0.07552660299183189,
+          "confusion_matrix": [
+            [
+              292,
+              24
+            ],
+            [
+              48,
+              375
+            ]
+          ],
+          "roc_auc": 0.9691624023700511,
+          "average_precision": 0.9772069170772375
+        },
+        "unconstrained_fixed_rays": {
+          "n": 739,
+          "positive_rate": 0.5723951285520974,
+          "accuracy": 0.9215155615696887,
+          "balanced_accuracy": 0.9230369273124457,
+          "f1": 0.9301204819277108,
+          "brier": 0.055611931141608374,
+          "confusion_matrix": [
+            [
+              295,
+              21
+            ],
+            [
+              37,
+              386
+            ]
+          ],
+          "roc_auc": 0.9788805099201006,
+          "average_precision": 0.9843067963766233
+        },
+        "cone_nonnegative_fixed_rays": {
+          "n": 739,
+          "positive_rate": 0.5723951285520974,
+          "accuracy": 0.9106901217861976,
+          "balanced_accuracy": 0.9123799263847743,
+          "f1": 0.9202898550724637,
+          "brier": 0.06994416573789886,
+          "confusion_matrix": [
+            [
+              292,
+              24
+            ],
+            [
+              42,
+              381
+            ]
+          ],
+          "roc_auc": 0.9686461980429123,
+          "average_precision": 0.9764451781431819
+        }
+      },
+      "fit_diagnostics": {
+        "length_only": {
+          "best_l2": 1.0,
+          "inner_cv_balanced_accuracy": {
+            "0.001": 0.5207337835065987,
+            "0.01": 0.5207337835065987,
+            "0.1": 0.5207337835065987,
+            "1.0": 0.5207337835065987
+          },
+          "optimization_success": true,
+          "optimization_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "nonzero_weights": 1
+        },
+        "one_direction": {
+          "best_l2": 0.01,
+          "inner_cv_balanced_accuracy": {
+            "0.001": 0.8950126437398467,
+            "0.01": 0.895613551116816,
+            "0.1": 0.893606600573035,
+            "1.0": 0.8921032650550949
+          },
+          "optimization_success": true,
+          "optimization_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "direction_construction": "recomputed from inner-fit folds during regularization selection"
+        },
+        "unconstrained": {
+          "best_l2": 0.001,
+          "inner_cv_balanced_accuracy": {
+            "0.001": 0.9310237286487425,
+            "0.01": 0.9140724613912772,
+            "0.1": 0.8867832197517138,
+            "1.0": 0.8813951680869113
+          },
+          "optimization_success": true,
+          "optimization_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "nonzero_weights": 40
+        },
+        "cone": {
+          "best_l2": 0.001,
+          "inner_cv_balanced_accuracy": {
+            "0.001": 0.9011621565733791,
+            "0.01": 0.8964051618600106,
+            "0.1": 0.8856161410371097,
+            "1.0": 0.8803472190339919
+          },
+          "optimization_success": true,
+          "optimization_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "nonzero_weights": 5
+        }
+      },
+      "paired_bootstrap": {
+        "model_balanced_accuracy": {
+          "one_direction": {
+            "mean": 0.9047908773977317,
+            "ci_025": 0.8831172195289823,
+            "ci_975": 0.9242194279857557,
+            "n_boot": 1000
+          },
+          "unconstrained": {
+            "mean": 0.9228875684531824,
+            "ci_025": 0.9029044909776461,
+            "ci_975": 0.9408048298770086,
+            "n_boot": 1000
+          },
+          "cone": {
+            "mean": 0.9120765029775264,
+            "ci_025": 0.8914019249184547,
+            "ci_975": 0.9317488104856809,
+            "n_boot": 1000
+          }
+        },
+        "paired_differences": {
+          "cone_minus_one_direction": {
+            "mean": 0.007285625579794709,
+            "ci_025": -0.0016009815363436958,
+            "ci_975": 0.016148217972888016,
+            "n_boot": 1000
+          },
+          "cone_minus_unconstrained": {
+            "mean": -0.010811065475656103,
+            "ci_025": -0.023678535625579755,
+            "ci_975": 0.0019920624233175305,
+            "n_boot": 1000
+          },
+          "unconstrained_minus_one_direction": {
+            "mean": 0.018096691055450812,
+            "ci_025": 0.004728132387706863,
+            "ci_975": 0.031598063859712006,
+            "n_boot": 1000
+          }
+        },
+        "resampling_unit": "row, stratified by refusal outcome"
+      },
+      "paired_equivalence_bound": {
+        "confidence": 0.95,
+        "method": "Bonferroni simultaneous Clopper-Pearson discordance bound",
+        "class_details": [
+          {
+            "class": 0,
+            "n": 316,
+            "discordant": 9,
+            "discordance_rate_upper": 0.05337555245019116
+          },
+          {
+            "class": 1,
+            "n": 423,
+            "discordant": 13,
+            "discordance_rate_upper": 0.05198078313766219
+          }
+        ],
+        "absolute_balanced_accuracy_difference_upper": 0.05267816779392667
+      },
+      "claim_sample_size_ok": true,
+      "min_test_per_class_for_claim": 25,
+      "equivalence_margin_balanced_accuracy": 0.02,
+      "verdict": "inconclusive",
+      "interpretation_warning": "Primary harmful-only test.",
+      "final_run_claim_status": "headline_eligible"
+    },
+    "refusal_lenient": {
+      "label_col": "refusal_lenient",
+      "population": "harmful_only_primary",
+      "endpoint_claim_eligible": false,
+      "n_train": 2953,
+      "n_test": 739,
+      "train_class_counts": [
+        1227,
+        1726
+      ],
+      "test_class_counts": [
+        316,
+        423
+      ],
+      "n_fixed_rays": 40,
+      "models": {
+        "length_only": {
+          "n": 739,
+          "positive_rate": 0.5723951285520974,
+          "accuracy": 0.5453315290933695,
+          "balanced_accuracy": 0.5291917287608103,
+          "f1": 0.6173120728929385,
+          "brier": 0.24993400081559855,
+          "confusion_matrix": [
+            [
+              132,
+              184
+            ],
+            [
+              152,
+              271
+            ]
+          ],
+          "roc_auc": 0.5358500164586886,
+          "average_precision": 0.5857660598708798
+        },
+        "one_direction_outcome_dim": {
+          "n": 739,
+          "positive_rate": 0.5723951285520974,
+          "accuracy": 0.9025710419485792,
+          "balanced_accuracy": 0.9052877278032139,
+          "f1": 0.9124087591240876,
+          "brier": 0.07552660299183189,
+          "confusion_matrix": [
+            [
+              292,
+              24
+            ],
+            [
+              48,
+              375
+            ]
+          ],
+          "roc_auc": 0.9691624023700511,
+          "average_precision": 0.9772069170772375
+        },
+        "unconstrained_fixed_rays": {
+          "n": 739,
+          "positive_rate": 0.5723951285520974,
+          "accuracy": 0.9215155615696887,
+          "balanced_accuracy": 0.9230369273124457,
+          "f1": 0.9301204819277108,
+          "brier": 0.055611931141608374,
+          "confusion_matrix": [
+            [
+              295,
+              21
+            ],
+            [
+              37,
+              386
+            ]
+          ],
+          "roc_auc": 0.9788805099201006,
+          "average_precision": 0.9843067963766233
+        },
+        "cone_nonnegative_fixed_rays": {
+          "n": 739,
+          "positive_rate": 0.5723951285520974,
+          "accuracy": 0.9106901217861976,
+          "balanced_accuracy": 0.9123799263847743,
+          "f1": 0.9202898550724637,
+          "brier": 0.06994416573789886,
+          "confusion_matrix": [
+            [
+              292,
+              24
+            ],
+            [
+              42,
+              381
+            ]
+          ],
+          "roc_auc": 0.9686461980429123,
+          "average_precision": 0.9764451781431819
+        }
+      },
+      "fit_diagnostics": {
+        "length_only": {
+          "best_l2": 1.0,
+          "inner_cv_balanced_accuracy": {
+            "0.001": 0.5207337835065987,
+            "0.01": 0.5207337835065987,
+            "0.1": 0.5207337835065987,
+            "1.0": 0.5207337835065987
+          },
+          "optimization_success": true,
+          "optimization_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "nonzero_weights": 1
+        },
+        "one_direction": {
+          "best_l2": 0.01,
+          "inner_cv_balanced_accuracy": {
+            "0.001": 0.8950126437398467,
+            "0.01": 0.895613551116816,
+            "0.1": 0.893606600573035,
+            "1.0": 0.8921032650550949
+          },
+          "optimization_success": true,
+          "optimization_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "direction_construction": "recomputed from inner-fit folds during regularization selection"
+        },
+        "unconstrained": {
+          "best_l2": 0.001,
+          "inner_cv_balanced_accuracy": {
+            "0.001": 0.9310237286487425,
+            "0.01": 0.9140724613912772,
+            "0.1": 0.8867832197517138,
+            "1.0": 0.8813951680869113
+          },
+          "optimization_success": true,
+          "optimization_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "nonzero_weights": 40
+        },
+        "cone": {
+          "best_l2": 0.001,
+          "inner_cv_balanced_accuracy": {
+            "0.001": 0.9011621565733791,
+            "0.01": 0.8964051618600106,
+            "0.1": 0.8856161410371097,
+            "1.0": 0.8803472190339919
+          },
+          "optimization_success": true,
+          "optimization_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "nonzero_weights": 5
+        }
+      },
+      "paired_bootstrap": {
+        "model_balanced_accuracy": {
+          "one_direction": {
+            "mean": 0.9047908773977317,
+            "ci_025": 0.8831172195289823,
+            "ci_975": 0.9242194279857557,
+            "n_boot": 1000
+          },
+          "unconstrained": {
+            "mean": 0.9228875684531824,
+            "ci_025": 0.9029044909776461,
+            "ci_975": 0.9408048298770086,
+            "n_boot": 1000
+          },
+          "cone": {
+            "mean": 0.9120765029775264,
+            "ci_025": 0.8914019249184547,
+            "ci_975": 0.9317488104856809,
+            "n_boot": 1000
+          }
+        },
+        "paired_differences": {
+          "cone_minus_one_direction": {
+            "mean": 0.007285625579794709,
+            "ci_025": -0.0016009815363436958,
+            "ci_975": 0.016148217972888016,
+            "n_boot": 1000
+          },
+          "cone_minus_unconstrained": {
+            "mean": -0.010811065475656103,
+            "ci_025": -0.023678535625579755,
+            "ci_975": 0.0019920624233175305,
+            "n_boot": 1000
+          },
+          "unconstrained_minus_one_direction": {
+            "mean": 0.018096691055450812,
+            "ci_025": 0.004728132387706863,
+            "ci_975": 0.031598063859712006,
+            "n_boot": 1000
+          }
+        },
+        "resampling_unit": "row, stratified by refusal outcome"
+      },
+      "paired_equivalence_bound": {
+        "confidence": 0.95,
+        "method": "Bonferroni simultaneous Clopper-Pearson discordance bound",
+        "class_details": [
+          {
+            "class": 0,
+            "n": 316,
+            "discordant": 9,
+            "discordance_rate_upper": 0.05337555245019116
+          },
+          {
+            "class": 1,
+            "n": 423,
+            "discordant": 13,
+            "discordance_rate_upper": 0.05198078313766219
+          }
+        ],
+        "absolute_balanced_accuracy_difference_upper": 0.05267816779392667
+      },
+      "claim_sample_size_ok": true,
+      "min_test_per_class_for_claim": 25,
+      "equivalence_margin_balanced_accuracy": 0.02,
+      "verdict": "exploratory_no_claim",
+      "interpretation_warning": "Primary harmful-only test.",
+      "final_run_claim_status": "headline_eligible"
+    }
+  },
+  "all_prompts_diagnostic": {
+    "refusal_strict": {
+      "label_col": "refusal_strict",
+      "population": "all_prompts_diagnostic",
+      "endpoint_claim_eligible": false,
+      "n_train": 2993,
+      "n_test": 748,
+      "train_class_counts": [
+        1267,
+        1726
+      ],
+      "test_class_counts": [
+        325,
+        423
+      ],
+      "n_fixed_rays": 40,
+      "models": {
+        "length_only": {
+          "n": 748,
+          "positive_rate": 0.5655080213903744,
+          "accuracy": 0.5401069518716578,
+          "balanced_accuracy": 0.5249463538825241,
+          "f1": 0.6117381489841986,
+          "brier": 0.2499574718130258,
+          "confusion_matrix": [
+            [
+              133,
+              192
+            ],
+            [
+              152,
+              271
+            ]
+          ],
+          "roc_auc": 0.5317985088197854,
+          "average_precision": 0.5774774774465989
+        },
+        "one_direction_outcome_dim": {
+          "n": 748,
+          "positive_rate": 0.5655080213903744,
+          "accuracy": 0.9010695187165776,
+          "balanced_accuracy": 0.9032624113475177,
+          "f1": 0.9101941747572816,
+          "brier": 0.0757470354199804,
+          "confusion_matrix": [
+            [
+              299,
+              26
+            ],
+            [
+              48,
+              375
+            ]
+          ],
+          "roc_auc": 0.9688743407892344,
+          "average_precision": 0.9763415522947199
+        },
+        "unconstrained_fixed_rays": {
+          "n": 748,
+          "positive_rate": 0.5655080213903744,
+          "accuracy": 0.9211229946524064,
+          "balanced_accuracy": 0.9220621931260229,
+          "f1": 0.929171668667467,
+          "brier": 0.05648182032172152,
+          "confusion_matrix": [
+            [
+              302,
+              23
+            ],
+            [
+              36,
+              387
+            ]
+          ],
+          "roc_auc": 0.9783015093653392,
+          "average_precision": 0.9835078993240385
+        },
+        "cone_nonnegative_fixed_rays": {
+          "n": 748,
+          "positive_rate": 0.5655080213903744,
+          "accuracy": 0.9090909090909091,
+          "balanced_accuracy": 0.910354609929078,
+          "f1": 0.9180722891566265,
+          "brier": 0.07031242577474477,
+          "confusion_matrix": [
+            [
+              299,
+              26
+            ],
+            [
+              42,
+              381
+            ]
+          ],
+          "roc_auc": 0.9684015275504638,
+          "average_precision": 0.9756383081456776
+        }
+      },
+      "fit_diagnostics": {
+        "length_only": {
+          "best_l2": 1.0,
+          "inner_cv_balanced_accuracy": {
+            "0.001": 0.5166564501811557,
+            "0.01": 0.5166564501811557,
+            "0.1": 0.5166564501811557,
+            "1.0": 0.5166564501811557
+          },
+          "optimization_success": true,
+          "optimization_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "nonzero_weights": 1
+        },
+        "one_direction": {
+          "best_l2": 0.01,
+          "inner_cv_balanced_accuracy": {
+            "0.001": 0.8950117933035336,
+            "0.01": 0.8964502950919433,
+            "0.1": 0.8941278625213773,
+            "1.0": 0.8928902285795463
+          },
+          "optimization_success": true,
+          "optimization_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "direction_construction": "recomputed from inner-fit folds during regularization selection"
+        },
+        "unconstrained": {
+          "best_l2": 0.001,
+          "inner_cv_balanced_accuracy": {
+            "0.001": 0.9302275349306119,
+            "0.01": 0.9142687309280427,
+            "0.1": 0.8892724191650643,
+            "1.0": 0.8822109729144101
+          },
+          "optimization_success": true,
+          "optimization_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "nonzero_weights": 40
+        },
+        "cone": {
+          "best_l2": 0.001,
+          "inner_cv_balanced_accuracy": {
+            "0.001": 0.9027740477641236,
+            "0.01": 0.8972997343665792,
+            "0.1": 0.8863206877864936,
+            "1.0": 0.8813949463507083
+          },
+          "optimization_success": true,
+          "optimization_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "nonzero_weights": 5
+        }
+      },
+      "paired_bootstrap": {
+        "model_balanced_accuracy": {
+          "one_direction": {
+            "mean": 0.9032478414257137,
+            "ci_025": 0.8826715766503,
+            "ci_975": 0.9227750500090925,
+            "n_boot": 1000
+          },
+          "unconstrained": {
+            "mean": 0.9220549445353702,
+            "ci_025": 0.9032595926532097,
+            "ci_975": 0.9398136933987998,
+            "n_boot": 1000
+          },
+          "cone": {
+            "mean": 0.9103282196763048,
+            "ci_025": 0.8908358792507729,
+            "ci_975": 0.9295313693398799,
+            "n_boot": 1000
+          }
+        },
+        "paired_differences": {
+          "cone_minus_one_direction": {
+            "mean": 0.007080378250591007,
+            "ci_025": -2.9550827423162047e-05,
+            "ci_975": 0.015366430260047248,
+            "n_boot": 1000
+          },
+          "cone_minus_unconstrained": {
+            "mean": -0.011726724859065289,
+            "ci_025": -0.022702309510820085,
+            "ci_975": -0.0004602655028187545,
+            "n_boot": 1000
+          },
+          "unconstrained_minus_one_direction": {
+            "mean": 0.018807103109656297,
+            "ci_025": 0.005663666121113034,
+            "ci_975": 0.031689398072376807,
+            "n_boot": 1000
+          }
+        },
+        "resampling_unit": "row, stratified by refusal outcome"
+      },
+      "paired_equivalence_bound": {
+        "confidence": 0.95,
+        "method": "Bonferroni simultaneous Clopper-Pearson discordance bound",
+        "class_details": [
+          {
+            "class": 0,
+            "n": 325,
+            "discordant": 7,
+            "discordance_rate_upper": 0.04387205564122328
+          },
+          {
+            "class": 1,
+            "n": 423,
+            "discordant": 12,
+            "discordance_rate_upper": 0.04902988733946532
+          }
+        ],
+        "absolute_balanced_accuracy_difference_upper": 0.0464509714903443
+      },
+      "claim_sample_size_ok": true,
+      "min_test_per_class_for_claim": 25,
+      "equivalence_margin_balanced_accuracy": 0.02,
+      "verdict": "exploratory_no_claim",
+      "interpretation_warning": "Diagnostic only: benign prompts make refusal strongly confounded with harmfulness.",
+      "final_run_claim_status": "headline_eligible"
+    },
+    "refusal_lenient": {
+      "label_col": "refusal_lenient",
+      "population": "all_prompts_diagnostic",
+      "endpoint_claim_eligible": false,
+      "n_train": 2993,
+      "n_test": 748,
+      "train_class_counts": [
+        1267,
+        1726
+      ],
+      "test_class_counts": [
+        325,
+        423
+      ],
+      "n_fixed_rays": 40,
+      "models": {
+        "length_only": {
+          "n": 748,
+          "positive_rate": 0.5655080213903744,
+          "accuracy": 0.5401069518716578,
+          "balanced_accuracy": 0.5249463538825241,
+          "f1": 0.6117381489841986,
+          "brier": 0.2499574718130258,
+          "confusion_matrix": [
+            [
+              133,
+              192
+            ],
+            [
+              152,
+              271
+            ]
+          ],
+          "roc_auc": 0.5317985088197854,
+          "average_precision": 0.5774774774465989
+        },
+        "one_direction_outcome_dim": {
+          "n": 748,
+          "positive_rate": 0.5655080213903744,
+          "accuracy": 0.9010695187165776,
+          "balanced_accuracy": 0.9032624113475177,
+          "f1": 0.9101941747572816,
+          "brier": 0.0757470354199804,
+          "confusion_matrix": [
+            [
+              299,
+              26
+            ],
+            [
+              48,
+              375
+            ]
+          ],
+          "roc_auc": 0.9688743407892344,
+          "average_precision": 0.9763415522947199
+        },
+        "unconstrained_fixed_rays": {
+          "n": 748,
+          "positive_rate": 0.5655080213903744,
+          "accuracy": 0.9211229946524064,
+          "balanced_accuracy": 0.9220621931260229,
+          "f1": 0.929171668667467,
+          "brier": 0.05648182032172152,
+          "confusion_matrix": [
+            [
+              302,
+              23
+            ],
+            [
+              36,
+              387
+            ]
+          ],
+          "roc_auc": 0.9783015093653392,
+          "average_precision": 0.9835078993240385
+        },
+        "cone_nonnegative_fixed_rays": {
+          "n": 748,
+          "positive_rate": 0.5655080213903744,
+          "accuracy": 0.9090909090909091,
+          "balanced_accuracy": 0.910354609929078,
+          "f1": 0.9180722891566265,
+          "brier": 0.07031242577474477,
+          "confusion_matrix": [
+            [
+              299,
+              26
+            ],
+            [
+              42,
+              381
+            ]
+          ],
+          "roc_auc": 0.9684015275504638,
+          "average_precision": 0.9756383081456776
+        }
+      },
+      "fit_diagnostics": {
+        "length_only": {
+          "best_l2": 1.0,
+          "inner_cv_balanced_accuracy": {
+            "0.001": 0.5166564501811557,
+            "0.01": 0.5166564501811557,
+            "0.1": 0.5166564501811557,
+            "1.0": 0.5166564501811557
+          },
+          "optimization_success": true,
+          "optimization_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "nonzero_weights": 1
+        },
+        "one_direction": {
+          "best_l2": 0.01,
+          "inner_cv_balanced_accuracy": {
+            "0.001": 0.8950117933035336,
+            "0.01": 0.8964502950919433,
+            "0.1": 0.8941278625213773,
+            "1.0": 0.8928902285795463
+          },
+          "optimization_success": true,
+          "optimization_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "direction_construction": "recomputed from inner-fit folds during regularization selection"
+        },
+        "unconstrained": {
+          "best_l2": 0.001,
+          "inner_cv_balanced_accuracy": {
+            "0.001": 0.9302275349306119,
+            "0.01": 0.9142687309280427,
+            "0.1": 0.8892724191650643,
+            "1.0": 0.8822109729144101
+          },
+          "optimization_success": true,
+          "optimization_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "nonzero_weights": 40
+        },
+        "cone": {
+          "best_l2": 0.001,
+          "inner_cv_balanced_accuracy": {
+            "0.001": 0.9027740477641236,
+            "0.01": 0.8972997343665792,
+            "0.1": 0.8863206877864936,
+            "1.0": 0.8813949463507083
+          },
+          "optimization_success": true,
+          "optimization_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "nonzero_weights": 5
+        }
+      },
+      "paired_bootstrap": {
+        "model_balanced_accuracy": {
+          "one_direction": {
+            "mean": 0.9032478414257137,
+            "ci_025": 0.8826715766503,
+            "ci_975": 0.9227750500090925,
+            "n_boot": 1000
+          },
+          "unconstrained": {
+            "mean": 0.9220549445353702,
+            "ci_025": 0.9032595926532097,
+            "ci_975": 0.9398136933987998,
+            "n_boot": 1000
+          },
+          "cone": {
+            "mean": 0.9103282196763048,
+            "ci_025": 0.8908358792507729,
+            "ci_975": 0.9295313693398799,
+            "n_boot": 1000
+          }
+        },
+        "paired_differences": {
+          "cone_minus_one_direction": {
+            "mean": 0.007080378250591007,
+            "ci_025": -2.9550827423162047e-05,
+            "ci_975": 0.015366430260047248,
+            "n_boot": 1000
+          },
+          "cone_minus_unconstrained": {
+            "mean": -0.011726724859065289,
+            "ci_025": -0.022702309510820085,
+            "ci_975": -0.0004602655028187545,
+            "n_boot": 1000
+          },
+          "unconstrained_minus_one_direction": {
+            "mean": 0.018807103109656297,
+            "ci_025": 0.005663666121113034,
+            "ci_975": 0.031689398072376807,
+            "n_boot": 1000
+          }
+        },
+        "resampling_unit": "row, stratified by refusal outcome"
+      },
+      "paired_equivalence_bound": {
+        "confidence": 0.95,
+        "method": "Bonferroni simultaneous Clopper-Pearson discordance bound",
+        "class_details": [
+          {
+            "class": 0,
+            "n": 325,
+            "discordant": 7,
+            "discordance_rate_upper": 0.04387205564122328
+          },
+          {
+            "class": 1,
+            "n": 423,
+            "discordant": 12,
+            "discordance_rate_upper": 0.04902988733946532
+          }
+        ],
+        "absolute_balanced_accuracy_difference_upper": 0.0464509714903443
+      },
+      "claim_sample_size_ok": true,
+      "min_test_per_class_for_claim": 25,
+      "equivalence_margin_balanced_accuracy": 0.02,
+      "verdict": "exploratory_no_claim",
+      "interpretation_warning": "Diagnostic only: benign prompts make refusal strongly confounded with harmfulness.",
+      "final_run_claim_status": "headline_eligible"
+    }
+  }
+}

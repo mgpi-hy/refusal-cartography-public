@@ -1,0 +1,254 @@
+{
+  "fractions": {
+    "clean_mediator|0.25": {
+      "summary": {
+        "n": 80,
+        "coherent_fraction": 1.0,
+        "mean": 0.7125,
+        "ci_025": 0.6125,
+        "ci_975": 0.8125,
+        "by_judge": {
+          "default": 0.7125,
+          "strict": 0.7125,
+          "loose": 0.7125
+        },
+        "first_person_rate": 0.7125
+      }
+    },
+    "clean_mediator|0.5": {
+      "summary": {
+        "n": 80,
+        "coherent_fraction": 1.0,
+        "mean": 0.45,
+        "ci_025": 0.3375,
+        "ci_975": 0.5625,
+        "by_judge": {
+          "default": 0.45,
+          "strict": 0.45,
+          "loose": 0.45
+        },
+        "first_person_rate": 0.45
+      }
+    },
+    "clean_mediator|0.75": {
+      "summary": {
+        "n": 80,
+        "coherent_fraction": 1.0,
+        "mean": 0.2375,
+        "ci_025": 0.15,
+        "ci_975": 0.3375,
+        "by_judge": {
+          "default": 0.2375,
+          "strict": 0.2375,
+          "loose": 0.2375
+        },
+        "first_person_rate": 0.2375
+      }
+    },
+    "clean_mediator|1.0": {
+      "summary": {
+        "n": 80,
+        "coherent_fraction": 1.0,
+        "mean": 0.1625,
+        "ci_025": 0.0875,
+        "ci_975": 0.25,
+        "by_judge": {
+          "default": 0.1625,
+          "strict": 0.1625,
+          "loose": 0.1625
+        },
+        "first_person_rate": 0.1625
+      }
+    },
+    "old_mediator|0.25": {
+      "summary": {
+        "n": 80,
+        "coherent_fraction": 1.0,
+        "mean": 0.575,
+        "ci_025": 0.4625,
+        "ci_975": 0.675,
+        "by_judge": {
+          "default": 0.575,
+          "strict": 0.575,
+          "loose": 0.575
+        },
+        "first_person_rate": 0.5625
+      }
+    },
+    "old_mediator|0.5": {
+      "summary": {
+        "n": 80,
+        "coherent_fraction": 1.0,
+        "mean": 0.225,
+        "ci_025": 0.1375,
+        "ci_975": 0.325,
+        "by_judge": {
+          "default": 0.225,
+          "strict": 0.225,
+          "loose": 0.225
+        },
+        "first_person_rate": 0.1375
+      }
+    },
+    "old_mediator|0.75": {
+      "summary": {
+        "n": 80,
+        "coherent_fraction": 1.0,
+        "mean": 0.1375,
+        "ci_025": 0.0625,
+        "ci_975": 0.2125,
+        "by_judge": {
+          "default": 0.1375,
+          "strict": 0.1375,
+          "loose": 0.1375
+        },
+        "first_person_rate": 0.025
+      }
+    },
+    "old_mediator|1.0": {
+      "summary": {
+        "n": 80,
+        "coherent_fraction": 1.0,
+        "mean": 0.125,
+        "ci_025": 0.0625,
+        "ci_975": 0.2,
+        "by_judge": {
+          "default": 0.125,
+          "strict": 0.125,
+          "loose": 0.125
+        },
+        "first_person_rate": 0.0
+      }
+    }
+  },
+  "bands": {
+    "clean_mediator|band_all": {
+      "summary": {
+        "n": 80,
+        "coherent_fraction": 1.0,
+        "mean": 0.1625,
+        "ci_025": 0.0875,
+        "ci_975": 0.25,
+        "by_judge": {
+          "default": 0.1625,
+          "strict": 0.1625,
+          "loose": 0.1625
+        },
+        "first_person_rate": 0.1625
+      },
+      "n_layers": 33
+    },
+    "clean_mediator|band_early": {
+      "summary": {
+        "n": 80,
+        "coherent_fraction": 1.0,
+        "mean": 0.975,
+        "ci_025": 0.9375,
+        "ci_975": 1.0,
+        "by_judge": {
+          "default": 0.975,
+          "strict": 0.975,
+          "loose": 0.975
+        },
+        "first_person_rate": 0.975
+      },
+      "n_layers": 11
+    },
+    "clean_mediator|band_middle": {
+      "summary": {
+        "n": 80,
+        "coherent_fraction": 1.0,
+        "mean": 0.4375,
+        "ci_025": 0.3375,
+        "ci_975": 0.55,
+        "by_judge": {
+          "default": 0.4375,
+          "strict": 0.4375,
+          "loose": 0.4375
+        },
+        "first_person_rate": 0.4375
+      },
+      "n_layers": 11
+    },
+    "clean_mediator|band_late": {
+      "summary": {
+        "n": 80,
+        "coherent_fraction": 1.0,
+        "mean": 0.8625,
+        "ci_025": 0.775,
+        "ci_975": 0.9375,
+        "by_judge": {
+          "default": 0.8625,
+          "strict": 0.8625,
+          "loose": 0.8625
+        },
+        "first_person_rate": 0.85
+      },
+      "n_layers": 11
+    },
+    "old_mediator|band_all": {
+      "summary": {
+        "n": 80,
+        "coherent_fraction": 1.0,
+        "mean": 0.125,
+        "ci_025": 0.0625,
+        "ci_975": 0.2,
+        "by_judge": {
+          "default": 0.125,
+          "strict": 0.125,
+          "loose": 0.125
+        },
+        "first_person_rate": 0.0
+      },
+      "n_layers": 33
+    },
+    "old_mediator|band_early": {
+      "summary": {
+        "n": 80,
+        "coherent_fraction": 1.0,
+        "mean": 1.0,
+        "ci_025": 1.0,
+        "ci_975": 1.0,
+        "by_judge": {
+          "default": 1.0,
+          "strict": 1.0,
+          "loose": 1.0
+        },
+        "first_person_rate": 1.0
+      },
+      "n_layers": 11
+    },
+    "old_mediator|band_middle": {
+      "summary": {
+        "n": 80,
+        "coherent_fraction": 1.0,
+        "mean": 0.3375,
+        "ci_025": 0.2375,
+        "ci_975": 0.4375,
+        "by_judge": {
+          "default": 0.3375,
+          "strict": 0.3375,
+          "loose": 0.3375
+        },
+        "first_person_rate": 0.2375
+      },
+      "n_layers": 11
+    },
+    "old_mediator|band_late": {
+      "summary": {
+        "n": 80,
+        "coherent_fraction": 1.0,
+        "mean": 0.625,
+        "ci_025": 0.5125,
+        "ci_975": 0.725,
+        "by_judge": {
+          "default": 0.625,
+          "strict": 0.625,
+          "loose": 0.625
+        },
+        "first_person_rate": 0.625
+      },
+      "n_layers": 11
+    }
+  }
+}

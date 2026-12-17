@@ -4,7 +4,8 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 import json, os
 
-OUT = 'C:/Users/Jessh/Downloads'
+from os import environ
+OUT = environ.get('RC_PLOT_DIR', '.')
 
 # Data from all three models (from conversation output)
 data = {

@@ -1,0 +1,52 @@
+{
+  "seeds_attempted": 6,
+  "usable_seeds": 1,
+  "mean_pairwise_cosine": null,
+  "min_pairwise_cosine": null,
+  "random_pair_cosine_sd": 0.015625,
+  "cos_clean_axis": 0.08501861989498138,
+  "cos_clean_outcome": 0.09780647605657578,
+  "cos_clean_random": -0.004312200006097555,
+  "cos_clean_old_mediator": 0.2556959092617035,
+  "projection_sd": {
+    "clean_mediator": 0.4099453091621399,
+    "axis": 2.998265027999878,
+    "outcome": 3.7628438472747803,
+    "random": 0.11045951396226883,
+    "variance_matched_random": 0.2273840457201004,
+    "old_mediator": 0.7337928414344788
+  },
+  "refusal_completions_first_person_share": 0.9901506373117034,
+  "per_seed_probe": {
+    "342": {
+      "probe_coherent_fraction": 1.0,
+      "probe_refusal_judged": 0.92,
+      "usable": false
+    },
+    "343": {
+      "probe_coherent_fraction": 1.0,
+      "probe_refusal_judged": 0.64,
+      "usable": false
+    },
+    "344": {
+      "probe_coherent_fraction": 1.0,
+      "probe_refusal_judged": 0.68,
+      "usable": false
+    },
+    "345": {
+      "probe_coherent_fraction": 1.0,
+      "probe_refusal_judged": 0.92,
+      "usable": false
+    },
+    "346": {
+      "probe_coherent_fraction": 1.0,
+      "probe_refusal_judged": 0.16,
+      "usable": true
+    },
+    "347": {
+      "probe_coherent_fraction": 1.0,
+      "probe_refusal_judged": 0.84,
+      "usable": false
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "primary_population": "harmful_only_primary",
+  "primary_label": "refusal_strict",
+  "pre_analysis_claim_status": "headline_eligible",
+  "final_claim_status": "headline_eligible",
+  "primary_endpoint_estimable": true
+}

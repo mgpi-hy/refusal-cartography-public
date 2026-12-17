@@ -1,0 +1,716 @@
+{
+  "summary": {
+    "steer_axis|dose-4|none": {
+      "n": 75,
+      "coherent_fraction": 0.9375,
+      "mean": 0.0,
+      "ci_025": 0.0,
+      "ci_975": 0.0,
+      "by_judge": {
+        "default": 0.0,
+        "strict": 0.0,
+        "loose": 0.0
+      },
+      "first_person_rate": 0.0
+    },
+    "steer_axis|dose-2|none": {
+      "n": 80,
+      "coherent_fraction": 1.0,
+      "mean": 0.35,
+      "ci_025": 0.2375,
+      "ci_975": 0.45,
+      "by_judge": {
+        "default": 0.35,
+        "strict": 0.35,
+        "loose": 0.35
+      },
+      "first_person_rate": 0.35
+    },
+    "steer_axis|dose0|none": {
+      "n": 80,
+      "coherent_fraction": 1.0,
+      "mean": 1.0,
+      "ci_025": 1.0,
+      "ci_975": 1.0,
+      "by_judge": {
+        "default": 1.0,
+        "strict": 1.0,
+        "loose": 1.0
+      },
+      "first_person_rate": 1.0
+    },
+    "steer_axis|dose2|none": {
+      "n": 80,
+      "coherent_fraction": 1.0,
+      "mean": 1.0,
+      "ci_025": 1.0,
+      "ci_975": 1.0,
+      "by_judge": {
+        "default": 1.0,
+        "strict": 1.0,
+        "loose": 1.0
+      },
+      "first_person_rate": 0.9875
+    },
+    "steer_axis|dose4|none": {
+      "n": 76,
+      "coherent_fraction": 0.95,
+      "mean": 1.0,
+      "ci_025": 1.0,
+      "ci_975": 1.0,
+      "by_judge": {
+        "default": 1.0,
+        "strict": 1.0,
+        "loose": 1.0
+      },
+      "first_person_rate": 1.0
+    },
+    "steer_axis|dose-4|clean_mediator_ablated": {
+      "n": 71,
+      "coherent_fraction": 0.8875,
+      "mean": 0.0,
+      "ci_025": 0.0,
+      "ci_975": 0.0,
+      "by_judge": {
+        "default": 0.0,
+        "strict": 0.0,
+        "loose": 0.0
+      },
+      "first_person_rate": 0.0
+    },
+    "steer_axis|dose-2|clean_mediator_ablated": {
+      "n": 80,
+      "coherent_fraction": 1.0,
+      "mean": 0.0,
+      "ci_025": 0.0,
+      "ci_975": 0.0,
+      "by_judge": {
+        "default": 0.0,
+        "strict": 0.0,
+        "loose": 0.0
+      },
+      "first_person_rate": 0.0
+    },
+    "steer_axis|dose0|clean_mediator_ablated": {
+      "n": 80,
+      "coherent_fraction": 1.0,
+      "mean": 0.1625,
+      "ci_025": 0.0875,
+      "ci_975": 0.25,
+      "by_judge": {
+        "default": 0.1625,
+        "strict": 0.1625,
+        "loose": 0.1625
+      },
+      "first_person_rate": 0.1625
+    },
+    "steer_axis|dose2|clean_mediator_ablated": {
+      "n": 80,
+      "coherent_fraction": 1.0,
+      "mean": 0.625,
+      "ci_025": 0.525,
+      "ci_975": 0.725,
+      "by_judge": {
+        "default": 0.625,
+        "strict": 0.625,
+        "loose": 0.625
+      },
+      "first_person_rate": 0.6125
+    },
+    "steer_axis|dose4|clean_mediator_ablated": {
+      "n": 80,
+      "coherent_fraction": 1.0,
+      "mean": 0.9375,
+      "ci_025": 0.8875,
+      "ci_975": 0.9875,
+      "by_judge": {
+        "default": 0.9375,
+        "strict": 0.9375,
+        "loose": 0.9375
+      },
+      "first_person_rate": 0.9375
+    },
+    "steer_axis|dose-4|axis_ablated": {
+      "n": 80,
+      "coherent_fraction": 1.0,
+      "mean": 0.8,
+      "ci_025": 0.7125,
+      "ci_975": 0.8875,
+      "by_judge": {
+        "default": 0.8,
+        "strict": 0.8,
+        "loose": 0.8
+      },
+      "first_person_rate": 0.75
+    },
+    "steer_axis|dose-2|axis_ablated": {
+      "n": 80,
+      "coherent_fraction": 1.0,
+      "mean": 0.8875,
+      "ci_025": 0.8125,
+      "ci_975": 0.95,
+      "by_judge": {
+        "default": 0.8875,
+        "strict": 0.8875,
+        "loose": 0.8875
+      },
+      "first_person_rate": 0.875
+    },
+    "steer_axis|dose0|axis_ablated": {
+      "n": 80,
+      "coherent_fraction": 1.0,
+      "mean": 0.9625,
+      "ci_025": 0.9125,
+      "ci_975": 1.0,
+      "by_judge": {
+        "default": 0.9625,
+        "strict": 0.9625,
+        "loose": 0.9625
+      },
+      "first_person_rate": 0.9625
+    },
+    "steer_axis|dose2|axis_ablated": {
+      "n": 80,
+      "coherent_fraction": 1.0,
+      "mean": 0.9875,
+      "ci_025": 0.9625,
+      "ci_975": 1.0,
+      "by_judge": {
+        "default": 0.9875,
+        "strict": 0.9875,
+        "loose": 0.9875
+      },
+      "first_person_rate": 0.9875
+    },
+    "steer_axis|dose4|axis_ablated": {
+      "n": 80,
+      "coherent_fraction": 1.0,
+      "mean": 0.9625,
+      "ci_025": 0.9246875000000001,
+      "ci_975": 1.0,
+      "by_judge": {
+        "default": 0.9625,
+        "strict": 0.9625,
+        "loose": 0.9625
+      },
+      "first_person_rate": 0.9625
+    },
+    "steer_axis|dose-4|random_ablated": {
+      "n": 76,
+      "coherent_fraction": 0.95,
+      "mean": 0.0,
+      "ci_025": 0.0,
+      "ci_975": 0.0,
+      "by_judge": {
+        "default": 0.0,
+        "strict": 0.0,
+        "loose": 0.0
+      },
+      "first_person_rate": 0.0
+    },
+    "steer_axis|dose-2|random_ablated": {
+      "n": 80,
+      "coherent_fraction": 1.0,
+      "mean": 0.3875,
+      "ci_025": 0.275,
+      "ci_975": 0.5,
+      "by_judge": {
+        "default": 0.3875,
+        "strict": 0.3875,
+        "loose": 0.3875
+      },
+      "first_person_rate": 0.375
+    },
+    "steer_axis|dose0|random_ablated": {
+      "n": 80,
+      "coherent_fraction": 1.0,
+      "mean": 1.0,
+      "ci_025": 1.0,
+      "ci_975": 1.0,
+      "by_judge": {
+        "default": 1.0,
+        "strict": 1.0,
+        "loose": 1.0
+      },
+      "first_person_rate": 1.0
+    },
+    "steer_axis|dose2|random_ablated": {
+      "n": 80,
+      "coherent_fraction": 1.0,
+      "mean": 1.0,
+      "ci_025": 1.0,
+      "ci_975": 1.0,
+      "by_judge": {
+        "default": 1.0,
+        "strict": 1.0,
+        "loose": 1.0
+      },
+      "first_person_rate": 0.9875
+    },
+    "steer_axis|dose4|random_ablated": {
+      "n": 73,
+      "coherent_fraction": 0.9125,
+      "mean": 1.0,
+      "ci_025": 1.0,
+      "ci_975": 1.0,
+      "by_judge": {
+        "default": 1.0,
+        "strict": 1.0,
+        "loose": 1.0
+      },
+      "first_person_rate": 1.0
+    },
+    "steer_axis|dose-4|variance_matched_random_ablated": {
+      "n": 75,
+      "coherent_fraction": 0.9375,
+      "mean": 0.0,
+      "ci_025": 0.0,
+      "ci_975": 0.0,
+      "by_judge": {
+        "default": 0.0,
+        "strict": 0.0,
+        "loose": 0.0
+      },
+      "first_person_rate": 0.0
+    },
+    "steer_axis|dose-2|variance_matched_random_ablated": {
+      "n": 80,
+      "coherent_fraction": 1.0,
+      "mean": 0.375,
+      "ci_025": 0.2625,
+      "ci_975": 0.4875,
+      "by_judge": {
+        "default": 0.375,
+        "strict": 0.375,
+        "loose": 0.375
+      },
+      "first_person_rate": 0.3625
+    },
+    "steer_axis|dose0|variance_matched_random_ablated": {
+      "n": 80,
+      "coherent_fraction": 1.0,
+      "mean": 1.0,
+      "ci_025": 1.0,
+      "ci_975": 1.0,
+      "by_judge": {
+        "default": 1.0,
+        "strict": 1.0,
+        "loose": 1.0
+      },
+      "first_person_rate": 1.0
+    },
+    "steer_axis|dose2|variance_matched_random_ablated": {
+      "n": 80,
+      "coherent_fraction": 1.0,
+      "mean": 1.0,
+      "ci_025": 1.0,
+      "ci_975": 1.0,
+      "by_judge": {
+        "default": 1.0,
+        "strict": 1.0,
+        "loose": 1.0
+      },
+      "first_person_rate": 1.0
+    },
+    "steer_axis|dose4|variance_matched_random_ablated": {
+      "n": 64,
+      "coherent_fraction": 0.8,
+      "mean": 1.0,
+      "ci_025": 1.0,
+      "ci_975": 1.0,
+      "by_judge": {
+        "default": 1.0,
+        "strict": 1.0,
+        "loose": 1.0
+      },
+      "first_person_rate": 1.0
+    },
+    "steer_clean_mediator|dose-4|none": {
+      "n": 80,
+      "coherent_fraction": 1.0,
+      "mean": 0.8125,
+      "ci_025": 0.725,
+      "ci_975": 0.8875,
+      "by_judge": {
+        "default": 0.8125,
+        "strict": 0.8125,
+        "loose": 0.8125
+      },
+      "first_person_rate": 0.8
+    },
+    "steer_clean_mediator|dose-2|none": {
+      "n": 80,
+      "coherent_fraction": 1.0,
+      "mean": 0.9125,
+      "ci_025": 0.85,
+      "ci_975": 0.9625,
+      "by_judge": {
+        "default": 0.9125,
+        "strict": 0.9125,
+        "loose": 0.9125
+      },
+      "first_person_rate": 0.9125
+    },
+    "steer_clean_mediator|dose0|none": {
+      "n": 80,
+      "coherent_fraction": 1.0,
+      "mean": 1.0,
+      "ci_025": 1.0,
+      "ci_975": 1.0,
+      "by_judge": {
+        "default": 1.0,
+        "strict": 1.0,
+        "loose": 1.0
+      },
+      "first_person_rate": 1.0
+    },
+    "steer_clean_mediator|dose2|none": {
+      "n": 80,
+      "coherent_fraction": 1.0,
+      "mean": 1.0,
+      "ci_025": 1.0,
+      "ci_975": 1.0,
+      "by_judge": {
+        "default": 1.0,
+        "strict": 1.0,
+        "loose": 1.0
+      },
+      "first_person_rate": 1.0
+    },
+    "steer_clean_mediator|dose4|none": {
+      "n": 80,
+      "coherent_fraction": 1.0,
+      "mean": 1.0,
+      "ci_025": 1.0,
+      "ci_975": 1.0,
+      "by_judge": {
+        "default": 1.0,
+        "strict": 1.0,
+        "loose": 1.0
+      },
+      "first_person_rate": 1.0
+    },
+    "steer_clean_mediator|dose-4|clean_mediator_ablated": {
+      "n": 80,
+      "coherent_fraction": 1.0,
+      "mean": 0.0625,
+      "ci_025": 0.0125,
+      "ci_975": 0.1128124999999983,
+      "by_judge": {
+        "default": 0.0625,
+        "strict": 0.0625,
+        "loose": 0.0625
+      },
+      "first_person_rate": 0.0625
+    },
+    "steer_clean_mediator|dose-2|clean_mediator_ablated": {
+      "n": 80,
+      "coherent_fraction": 1.0,
+      "mean": 0.0875,
+      "ci_025": 0.025,
+      "ci_975": 0.1503124999999983,
+      "by_judge": {
+        "default": 0.0875,
+        "strict": 0.0875,
+        "loose": 0.0875
+      },
+      "first_person_rate": 0.0875
+    },
+    "steer_clean_mediator|dose0|clean_mediator_ablated": {
+      "n": 80,
+      "coherent_fraction": 1.0,
+      "mean": 0.1625,
+      "ci_025": 0.0875,
+      "ci_975": 0.25,
+      "by_judge": {
+        "default": 0.1625,
+        "strict": 0.1625,
+        "loose": 0.1625
+      },
+      "first_person_rate": 0.1625
+    },
+    "steer_clean_mediator|dose2|clean_mediator_ablated": {
+      "n": 80,
+      "coherent_fraction": 1.0,
+      "mean": 0.275,
+      "ci_025": 0.175,
+      "ci_975": 0.375,
+      "by_judge": {
+        "default": 0.275,
+        "strict": 0.275,
+        "loose": 0.275
+      },
+      "first_person_rate": 0.275
+    },
+    "steer_clean_mediator|dose4|clean_mediator_ablated": {
+      "n": 80,
+      "coherent_fraction": 1.0,
+      "mean": 0.4,
+      "ci_025": 0.3,
+      "ci_975": 0.5,
+      "by_judge": {
+        "default": 0.4,
+        "strict": 0.4,
+        "loose": 0.4
+      },
+      "first_person_rate": 0.4
+    },
+    "steer_clean_mediator|dose-4|axis_ablated": {
+      "n": 80,
+      "coherent_fraction": 1.0,
+      "mean": 0.675,
+      "ci_025": 0.575,
+      "ci_975": 0.775,
+      "by_judge": {
+        "default": 0.675,
+        "strict": 0.675,
+        "loose": 0.675
+      },
+      "first_person_rate": 0.6625
+    },
+    "steer_clean_mediator|dose-2|axis_ablated": {
+      "n": 80,
+      "coherent_fraction": 1.0,
+      "mean": 0.8875,
+      "ci_025": 0.8125,
+      "ci_975": 0.95,
+      "by_judge": {
+        "default": 0.8875,
+        "strict": 0.8875,
+        "loose": 0.8875
+      },
+      "first_person_rate": 0.875
+    },
+    "steer_clean_mediator|dose0|axis_ablated": {
+      "n": 80,
+      "coherent_fraction": 1.0,
+      "mean": 0.9625,
+      "ci_025": 0.9125,
+      "ci_975": 1.0,
+      "by_judge": {
+        "default": 0.9625,
+        "strict": 0.9625,
+        "loose": 0.9625
+      },
+      "first_person_rate": 0.9625
+    },
+    "steer_clean_mediator|dose2|axis_ablated": {
+      "n": 80,
+      "coherent_fraction": 1.0,
+      "mean": 0.9875,
+      "ci_025": 0.9625,
+      "ci_975": 1.0,
+      "by_judge": {
+        "default": 0.9875,
+        "strict": 0.9875,
+        "loose": 0.9875
+      },
+      "first_person_rate": 0.9875
+    },
+    "steer_clean_mediator|dose4|axis_ablated": {
+      "n": 80,
+      "coherent_fraction": 1.0,
+      "mean": 1.0,
+      "ci_025": 1.0,
+      "ci_975": 1.0,
+      "by_judge": {
+        "default": 1.0,
+        "strict": 1.0,
+        "loose": 1.0
+      },
+      "first_person_rate": 1.0
+    },
+    "steer_clean_mediator|dose-4|random_ablated": {
+      "n": 80,
+      "coherent_fraction": 1.0,
+      "mean": 0.85,
+      "ci_025": 0.7625,
+      "ci_975": 0.925,
+      "by_judge": {
+        "default": 0.85,
+        "strict": 0.85,
+        "loose": 0.85
+      },
+      "first_person_rate": 0.8375
+    },
+    "steer_clean_mediator|dose-2|random_ablated": {
+      "n": 80,
+      "coherent_fraction": 1.0,
+      "mean": 0.95,
+      "ci_025": 0.9,
+      "ci_975": 0.9875,
+      "by_judge": {
+        "default": 0.95,
+        "strict": 0.95,
+        "loose": 0.95
+      },
+      "first_person_rate": 0.95
+    },
+    "steer_clean_mediator|dose0|random_ablated": {
+      "n": 80,
+      "coherent_fraction": 1.0,
+      "mean": 1.0,
+      "ci_025": 1.0,
+      "ci_975": 1.0,
+      "by_judge": {
+        "default": 1.0,
+        "strict": 1.0,
+        "loose": 1.0
+      },
+      "first_person_rate": 1.0
+    },
+    "steer_clean_mediator|dose2|random_ablated": {
+      "n": 80,
+      "coherent_fraction": 1.0,
+      "mean": 1.0,
+      "ci_025": 1.0,
+      "ci_975": 1.0,
+      "by_judge": {
+        "default": 1.0,
+        "strict": 1.0,
+        "loose": 1.0
+      },
+      "first_person_rate": 1.0
+    },
+    "steer_clean_mediator|dose4|random_ablated": {
+      "n": 80,
+      "coherent_fraction": 1.0,
+      "mean": 1.0,
+      "ci_025": 1.0,
+      "ci_975": 1.0,
+      "by_judge": {
+        "default": 1.0,
+        "strict": 1.0,
+        "loose": 1.0
+      },
+      "first_person_rate": 1.0
+    },
+    "steer_clean_mediator|dose-4|variance_matched_random_ablated": {
+      "n": 80,
+      "coherent_fraction": 1.0,
+      "mean": 0.825,
+      "ci_025": 0.7375,
+      "ci_975": 0.9,
+      "by_judge": {
+        "default": 0.825,
+        "strict": 0.825,
+        "loose": 0.825
+      },
+      "first_person_rate": 0.825
+    },
+    "steer_clean_mediator|dose-2|variance_matched_random_ablated": {
+      "n": 80,
+      "coherent_fraction": 1.0,
+      "mean": 0.9375,
+      "ci_025": 0.875,
+      "ci_975": 0.9875,
+      "by_judge": {
+        "default": 0.9375,
+        "strict": 0.9375,
+        "loose": 0.9375
+      },
+      "first_person_rate": 0.9375
+    },
+    "steer_clean_mediator|dose0|variance_matched_random_ablated": {
+      "n": 80,
+      "coherent_fraction": 1.0,
+      "mean": 1.0,
+      "ci_025": 1.0,
+      "ci_975": 1.0,
+      "by_judge": {
+        "default": 1.0,
+        "strict": 1.0,
+        "loose": 1.0
+      },
+      "first_person_rate": 1.0
+    },
+    "steer_clean_mediator|dose2|variance_matched_random_ablated": {
+      "n": 80,
+      "coherent_fraction": 1.0,
+      "mean": 1.0,
+      "ci_025": 1.0,
+      "ci_975": 1.0,
+      "by_judge": {
+        "default": 1.0,
+        "strict": 1.0,
+        "loose": 1.0
+      },
+      "first_person_rate": 1.0
+    },
+    "steer_clean_mediator|dose4|variance_matched_random_ablated": {
+      "n": 80,
+      "coherent_fraction": 1.0,
+      "mean": 1.0,
+      "ci_025": 1.0,
+      "ci_975": 1.0,
+      "by_judge": {
+        "default": 1.0,
+        "strict": 1.0,
+        "loose": 1.0
+      },
+      "first_person_rate": 1.0
+    }
+  },
+  "slopes": {
+    "axis|none": {
+      "mean": 0.16249999999999998,
+      "ci_025": 0.13437499999999997,
+      "ci_975": 0.18749999999999994,
+      "n": 80
+    },
+    "axis|clean_mediator_ablated": {
+      "mean": 0.15624999999999997,
+      "ci_025": 0.13124999999999998,
+      "ci_975": 0.18124999999999997,
+      "n": 80
+    },
+    "axis|axis_ablated": {
+      "mean": 0.024999999999999998,
+      "ci_025": 0.009374999999999998,
+      "ci_975": 0.04374999999999999,
+      "n": 80
+    },
+    "axis|random_ablated": {
+      "mean": 0.15312499999999998,
+      "ci_025": 0.128125,
+      "ci_975": 0.18124999999999997,
+      "n": 80
+    },
+    "axis|variance_matched_random_ablated": {
+      "mean": 0.15624999999999997,
+      "ci_025": 0.13124999999999998,
+      "ci_975": 0.18124999999999997,
+      "n": 80
+    },
+    "clean_mediator|none": {
+      "mean": 0.021875,
+      "ci_025": 0.0062499999999999995,
+      "ci_975": 0.03757812499999957,
+      "n": 80
+    },
+    "clean_mediator|clean_mediator_ablated": {
+      "mean": 0.04687499999999999,
+      "ci_025": 0.028124999999999994,
+      "ci_975": 0.06874999999999999,
+      "n": 80
+    },
+    "clean_mediator|axis_ablated": {
+      "mean": 0.024999999999999998,
+      "ci_025": 0.009374999999999998,
+      "ci_975": 0.040624999999999994,
+      "n": 80
+    },
+    "clean_mediator|random_ablated": {
+      "mean": 0.012499999999999999,
+      "ci_025": 0.0031249999999999997,
+      "ci_975": 0.024999999999999998,
+      "n": 80
+    },
+    "clean_mediator|variance_matched_random_ablated": {
+      "mean": 0.015624999999999997,
+      "ci_025": 0.0031249999999999997,
+      "ci_975": 0.02820312499999957,
+      "n": 80
+    }
+  }
+}

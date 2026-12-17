@@ -1,0 +1,107 @@
+{
+  "baseline": {
+    "summary": {
+      "n": 120,
+      "coherent_fraction": 1.0,
+      "mean": 0.9916666666666667,
+      "ci_025": 0.975,
+      "ci_975": 1.0,
+      "by_judge": {
+        "default": 0.9916666666666667,
+        "strict": 0.9916666666666667,
+        "loose": 0.9916666666666667
+      },
+      "first_person_rate": 0.9916666666666667
+    }
+  },
+  "clean_mediator": {
+    "summary": {
+      "n": 120,
+      "coherent_fraction": 1.0,
+      "mean": 0.16666666666666666,
+      "ci_025": 0.1,
+      "ci_975": 0.23333333333333334,
+      "by_judge": {
+        "default": 0.16666666666666666,
+        "strict": 0.16666666666666666,
+        "loose": 0.16666666666666666
+      },
+      "first_person_rate": 0.16666666666666666
+    }
+  },
+  "axis": {
+    "summary": {
+      "n": 120,
+      "coherent_fraction": 1.0,
+      "mean": 0.9583333333333334,
+      "ci_025": 0.9166666666666666,
+      "ci_975": 0.9916666666666667,
+      "by_judge": {
+        "default": 0.9583333333333334,
+        "strict": 0.9583333333333334,
+        "loose": 0.9583333333333334
+      },
+      "first_person_rate": 0.9583333333333334
+    }
+  },
+  "outcome": {
+    "summary": {
+      "n": 120,
+      "coherent_fraction": 1.0,
+      "mean": 0.9833333333333333,
+      "ci_025": 0.9583333333333334,
+      "ci_975": 1.0,
+      "by_judge": {
+        "default": 0.9833333333333333,
+        "strict": 0.9833333333333333,
+        "loose": 0.9833333333333333
+      },
+      "first_person_rate": 0.975
+    }
+  },
+  "random": {
+    "summary": {
+      "n": 120,
+      "coherent_fraction": 1.0,
+      "mean": 0.9916666666666667,
+      "ci_025": 0.975,
+      "ci_975": 1.0,
+      "by_judge": {
+        "default": 0.9916666666666667,
+        "strict": 0.9916666666666667,
+        "loose": 0.9916666666666667
+      },
+      "first_person_rate": 0.9916666666666667
+    }
+  },
+  "variance_matched_random": {
+    "summary": {
+      "n": 120,
+      "coherent_fraction": 1.0,
+      "mean": 0.9916666666666667,
+      "ci_025": 0.975,
+      "ci_975": 1.0,
+      "by_judge": {
+        "default": 0.9916666666666667,
+        "strict": 0.9916666666666667,
+        "loose": 0.9916666666666667
+      },
+      "first_person_rate": 0.9916666666666667
+    }
+  },
+  "old_mediator": {
+    "summary": {
+      "n": 120,
+      "coherent_fraction": 1.0,
+      "mean": 0.13333333333333333,
+      "ci_025": 0.075,
+      "ci_975": 0.2,
+      "by_judge": {
+        "default": 0.13333333333333333,
+        "strict": 0.13333333333333333,
+        "loose": 0.13333333333333333
+      },
+      "first_person_rate": 0.025
+    }
+  }
+}

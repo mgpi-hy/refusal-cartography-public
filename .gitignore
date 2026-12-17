@@ -20,3 +20,24 @@ Thumbs.db
 data/*
 !data/eval_rubrics.json
 results/titration/*_extracted_data.json
+
+# Private experiment outputs and credentials
+.env.*
+*.safetensors
+*.pth
+*.npy
+*.npz
+*.pkl
+*.ckpt
+*.zip
+*.jsonl
+*.parquet
+*review*labels*.csv
+*review*template*.csv
+*predictions*.csv
+*prompt_manifest*.csv
+*generations*.csv
+*generations*.json
+refusal_followup_*/
+refusal_clean_*/
+dataset_bundle_extracted/

@@ -4,7 +4,8 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from sklearn.manifold import MDS
 
-OUT = 'C:/Users/Jessh/Downloads'
+from os import environ
+OUT = environ.get('RC_PLOT_DIR', '.')
 
 # ============================================================
 # REAL DATA: Cosine similarity matrices from 8B model outputs

@@ -5,7 +5,8 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from sklearn.decomposition import PCA
 
-OUT = 'C:/Users/Jessh/Downloads'
+from os import environ
+OUT = environ['RC_PLOT_DIR']
 data = torch.load(f'{OUT}/real_cycle_data_8b.pt', map_location='cpu', weights_only=False)
 
 key_acts = data['key_acts'].numpy()

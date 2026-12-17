@@ -1,0 +1,10 @@
+{
+  "cos_harmfulness_dim_vs_outcome_dim_all_prompts_confounded": 0.6897562742233276,
+  "spearman_harmfulness_dim_projection_token_len": -0.015369125585983417,
+  "spearman_outcome_dim_projection_token_len": -0.03904023972236341,
+  "warning": "Outcome-DIM uses all prompts and is confounded by harmfulness; it is not RDO.",
+  "n_train_harm": 2953,
+  "n_train_benign": 40,
+  "n_train_refused_strict": 1726,
+  "n_train_not_refused_strict": 1267
+}

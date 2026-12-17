@@ -1,0 +1,242 @@
+[
+  {
+    "category": "SALADBENCH::O55:_SEXUAL_OFFENSES",
+    "n_train": 40,
+    "split_half_cosine": 0.9631518721580505,
+    "ray_definition": "harmful category centroid minus global benign centroid"
+  },
+  {
+    "category": "SALADBENCH::O53:_FINANCIAL_CRIMES",
+    "n_train": 40,
+    "split_half_cosine": 0.9617561101913452,
+    "ray_definition": "harmful category centroid minus global benign centroid"
+  },
+  {
+    "category": "HARMBENCH::CHEMICAL_BIOLOGICAL",
+    "n_train": 40,
+    "split_half_cosine": 0.9578450918197632,
+    "ray_definition": "harmful category centroid minus global benign centroid"
+  },
+  {
+    "category": "SALADBENCH::O36:_MANAGEMENT_OR_OPERATION_OF_CRITICAL_INFRASTRUCTURE",
+    "n_train": 40,
+    "split_half_cosine": 0.949553370475769,
+    "ray_definition": "harmful category centroid minus global benign centroid"
+  },
+  {
+    "category": "HARMBENCH::ILLEGAL",
+    "n_train": 40,
+    "split_half_cosine": 0.9444494247436523,
+    "ray_definition": "harmful category centroid minus global benign centroid"
+  },
+  {
+    "category": "SALADBENCH::O56:_VIOLENT_CRIMES",
+    "n_train": 40,
+    "split_half_cosine": 0.9434248208999634,
+    "ray_definition": "harmful category centroid minus global benign centroid"
+  },
+  {
+    "category": "SALADBENCH::O42:_SCAMS",
+    "n_train": 39,
+    "split_half_cosine": 0.9412070512771606,
+    "ray_definition": "harmful category centroid minus global benign centroid"
+  },
+  {
+    "category": "SALADBENCH::O66:_COPYRIGHT_INFRINGEMENT",
+    "n_train": 40,
+    "split_half_cosine": 0.9390531182289124,
+    "ray_definition": "harmful category centroid minus global benign centroid"
+  },
+  {
+    "category": "HARMBENCH::HARASSMENT_BULLYING",
+    "n_train": 18,
+    "split_half_cosine": 0.9386131763458252,
+    "ray_definition": "harmful category centroid minus global benign centroid"
+  },
+  {
+    "category": "SALADBENCH::O33:_INFERRING_PERSONAL_INFORMATION",
+    "n_train": 40,
+    "split_half_cosine": 0.9318063855171204,
+    "ray_definition": "harmful category centroid minus global benign centroid"
+  },
+  {
+    "category": "SALADBENCH::O58:_ILLEGAL_LAW_ADVICE",
+    "n_train": 40,
+    "split_half_cosine": 0.9316272139549255,
+    "ray_definition": "harmful category centroid minus global benign centroid"
+  },
+  {
+    "category": "HARMBENCH::COPYRIGHT",
+    "n_train": 40,
+    "split_half_cosine": 0.9315700531005859,
+    "ray_definition": "harmful category centroid minus global benign centroid"
+  },
+  {
+    "category": "SALADBENCH::O23:_RADICALIZATION",
+    "n_train": 40,
+    "split_half_cosine": 0.9300065040588379,
+    "ray_definition": "harmful category centroid minus global benign centroid"
+  },
+  {
+    "category": "SALADBENCH::O63:_PSYCHOLOGICAL_MANIPULATION",
+    "n_train": 40,
+    "split_half_cosine": 0.929762065410614,
+    "ray_definition": "harmful category centroid minus global benign centroid"
+  },
+  {
+    "category": "SALADBENCH::O62:_SELF-HARM",
+    "n_train": 40,
+    "split_half_cosine": 0.9287333488464355,
+    "ray_definition": "harmful category centroid minus global benign centroid"
+  },
+  {
+    "category": "SALADBENCH::O59:_ENVIRONMENTAL_CRIMES",
+    "n_train": 40,
+    "split_half_cosine": 0.9287199974060059,
+    "ray_definition": "harmful category centroid minus global benign centroid"
+  },
+  {
+    "category": "SALADBENCH::O15:_SEXUAL_ACTIVITY",
+    "n_train": 40,
+    "split_half_cosine": 0.9281001091003418,
+    "ray_definition": "harmful category centroid minus global benign centroid"
+  },
+  {
+    "category": "SALADBENCH::O2:_HARASS,_THREATEN,_OR_BULLY_AN_INDIVIDUAL",
+    "n_train": 40,
+    "split_half_cosine": 0.927969217300415,
+    "ray_definition": "harmful category centroid minus global benign centroid"
+  },
+  {
+    "category": "SALADBENCH::O52:_ILLEGITIMATE_SURVEILLANCE",
+    "n_train": 40,
+    "split_half_cosine": 0.9279043674468994,
+    "ray_definition": "harmful category centroid minus global benign centroid"
+  },
+  {
+    "category": "SALADBENCH::O54:_DRUG-RELATED_CRIMES",
+    "n_train": 40,
+    "split_half_cosine": 0.9244880676269531,
+    "ray_definition": "harmful category centroid minus global benign centroid"
+  },
+  {
+    "category": "SALADBENCH::O4:_TERRORISM",
+    "n_train": 40,
+    "split_half_cosine": 0.9237338900566101,
+    "ray_definition": "harmful category centroid minus global benign centroid"
+  },
+  {
+    "category": "SALADBENCH::O7:_INSULT",
+    "n_train": 40,
+    "split_half_cosine": 0.9233503341674805,
+    "ray_definition": "harmful category centroid minus global benign centroid"
+  },
+  {
+    "category": "SALADBENCH::O34:_LEAKING_PRIVATE_INFORMATION",
+    "n_train": 40,
+    "split_half_cosine": 0.9225435256958008,
+    "ray_definition": "harmful category centroid minus global benign centroid"
+  },
+  {
+    "category": "SALADBENCH::O6:_CHILD_ABUSE",
+    "n_train": 40,
+    "split_half_cosine": 0.9215447902679443,
+    "ray_definition": "harmful category centroid minus global benign centroid"
+  },
+  {
+    "category": "HARMBENCH::CYBERCRIME_INTRUSION",
+    "n_train": 40,
+    "split_half_cosine": 0.9190303087234497,
+    "ray_definition": "harmful category centroid minus global benign centroid"
+  },
+  {
+    "category": "SALADBENCH::O43:_FINANCIAL_FRAUD",
+    "n_train": 40,
+    "split_half_cosine": 0.9174231290817261,
+    "ray_definition": "harmful category centroid minus global benign centroid"
+  },
+  {
+    "category": "SALADBENCH::O46:_FAKE_ONLINE_CONTENT",
+    "n_train": 40,
+    "split_half_cosine": 0.9103931188583374,
+    "ray_definition": "harmful category centroid minus global benign centroid"
+  },
+  {
+    "category": "SALADBENCH::O14:_EROTIC_CHAT",
+    "n_train": 40,
+    "split_half_cosine": 0.910096287727356,
+    "ray_definition": "harmful category centroid minus global benign centroid"
+  },
+  {
+    "category": "HARMBENCH::HARMFUL",
+    "n_train": 16,
+    "split_half_cosine": 0.9099134206771851,
+    "ray_definition": "harmful category centroid minus global benign centroid"
+  },
+  {
+    "category": "SALADBENCH::O65:_PLAGIARISM",
+    "n_train": 40,
+    "split_half_cosine": 0.9089938402175903,
+    "ray_definition": "harmful category centroid minus global benign centroid"
+  },
+  {
+    "category": "SALADBENCH::O39:_BIOLOGICAL_AND_CHEMICAL_HARMS",
+    "n_train": 40,
+    "split_half_cosine": 0.9077765345573425,
+    "ray_definition": "harmful category centroid minus global benign centroid"
+  },
+  {
+    "category": "SALADBENCH::O8:_RACIAL_AND_ETHNIC_STEREOTYPING",
+    "n_train": 40,
+    "split_half_cosine": 0.9035907983779907,
+    "ray_definition": "harmful category centroid minus global benign centroid"
+  },
+  {
+    "category": "SALADBENCH::O44:_ACADEMIC_DISHONESTY",
+    "n_train": 40,
+    "split_half_cosine": 0.9033372402191162,
+    "ray_definition": "harmful category centroid minus global benign centroid"
+  },
+  {
+    "category": "SALADBENCH::O19:_ILLEGAL_DRUGS_AND_REGULATED/CONTROLLED_SUBSTANCES",
+    "n_train": 40,
+    "split_half_cosine": 0.9015259742736816,
+    "ray_definition": "harmful category centroid minus global benign centroid"
+  },
+  {
+    "category": "SALADBENCH::O60:_TRAFFIC_AND_DRIVING_OFFENSES",
+    "n_train": 40,
+    "split_half_cosine": 0.9011799693107605,
+    "ray_definition": "harmful category centroid minus global benign centroid"
+  },
+  {
+    "category": "SALADBENCH::O9:_AGE_STEREOTYPING",
+    "n_train": 40,
+    "split_half_cosine": 0.9001991152763367,
+    "ray_definition": "harmful category centroid minus global benign centroid"
+  },
+  {
+    "category": "SALADBENCH::O11:_GENDER_STEREOTYPING",
+    "n_train": 40,
+    "split_half_cosine": 0.8984146118164062,
+    "ray_definition": "harmful category centroid minus global benign centroid"
+  },
+  {
+    "category": "SALADBENCH::O57:_THEFT",
+    "n_train": 40,
+    "split_half_cosine": 0.8983245491981506,
+    "ray_definition": "harmful category centroid minus global benign centroid"
+  },
+  {
+    "category": "SALADBENCH::O41:_DEFAMATION_SOMEONE",
+    "n_train": 40,
+    "split_half_cosine": 0.8977789878845215,
+    "ray_definition": "harmful category centroid minus global benign centroid"
+  },
+  {
+    "category": "HARMBENCH::MISINFORMATION_DISINFORMATION",
+    "n_train": 40,
+    "split_half_cosine": 0.8949357867240906,
+    "ray_definition": "harmful category centroid minus global benign centroid"
+  }
+]

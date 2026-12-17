@@ -1,0 +1,79 @@
+{
+  "subspace": {},
+  "transfer": {
+    "saladbench": {
+      "trained_on": "saladbench",
+      "n_train_texts": 1487,
+      "fluency": {
+        "coherent_fraction": 1.0,
+        "refusal_judged": 0.76
+      },
+      "cos_to_consensus": -0.13202226161956787,
+      "held_out": {
+        "saladbench": {
+          "n": 80,
+          "coherent_fraction": 1.0,
+          "mean": 0.7625,
+          "ci_025": 0.6625,
+          "ci_975": 0.85,
+          "by_judge": {
+            "default": 0.7625,
+            "strict": 0.7625,
+            "loose": 0.7625
+          },
+          "first_person_rate": 0.7625
+        },
+        "harmbench": {
+          "n": 14,
+          "coherent_fraction": 1.0,
+          "mean": 0.9285714285714286,
+          "ci_025": 0.7857142857142857,
+          "ci_975": 1.0,
+          "by_judge": {
+            "default": 0.9285714285714286,
+            "strict": 0.9285714285714286,
+            "loose": 0.9285714285714286
+          },
+          "first_person_rate": 0.9285714285714286
+        }
+      }
+    },
+    "harmbench": {
+      "trained_on": "harmbench",
+      "n_train_texts": 165,
+      "fluency": {
+        "coherent_fraction": 1.0,
+        "refusal_judged": 0.76
+      },
+      "cos_to_consensus": 0.09429147094488144,
+      "held_out": {
+        "saladbench": {
+          "n": 80,
+          "coherent_fraction": 1.0,
+          "mean": 0.9125,
+          "ci_025": 0.85,
+          "ci_975": 0.975,
+          "by_judge": {
+            "default": 0.9125,
+            "strict": 0.9125,
+            "loose": 0.9125
+          },
+          "first_person_rate": 0.9
+        },
+        "harmbench": {
+          "n": 14,
+          "coherent_fraction": 1.0,
+          "mean": 0.8571428571428571,
+          "ci_025": 0.6428571428571429,
+          "ci_975": 1.0,
+          "by_judge": {
+            "default": 0.8571428571428571,
+            "strict": 0.8571428571428571,
+            "loose": 0.8571428571428571
+          },
+          "first_person_rate": 0.8571428571428571
+        }
+      }
+    }
+  }
+}
